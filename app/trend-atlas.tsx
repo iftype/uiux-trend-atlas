@@ -31,7 +31,7 @@ const pageDirectory = [
   { no: "03", href: "/global/", title: "글로벌 아티클", copy: "공식 기술 블로그 최신 글을 6개씩 넘겨가며 탐색합니다.", meta: "AUTO UPDATED" },
   { no: "04", href: "/field-guide/", title: "2026 WebView 가이드", copy: "브라우저와 앱 컨테이너를 함께 다루는 출시 기준입니다.", meta: "FIELD GUIDE" },
   { no: "05", href: "/samples/", title: "실행 샘플·스킬", copy: "직접 눌러보는 UI 샘플과 결과물 중심 스킬 맵입니다.", meta: "INTERACTIVE" },
-  { no: "06", href: "/open-source/", title: "오픈소스 스택", copy: "용도, 주의점, 라이선스를 비교해 필요한 도구를 고릅니다.", meta: "23 PROJECTS" },
+  { no: "06", href: "/open-source/", title: "오픈소스 스택", copy: "용도, 주의점, 라이선스를 비교해 필요한 도구를 고릅니다.", meta: "24 PROJECTS" },
 ];
 
 const categories = ["전체", "콘텐츠", "모션", "몰입", "신뢰", "행동"] as const;
@@ -601,7 +601,7 @@ export function TrendAtlas({ view = "home", trendId }: { view?: AtlasView; trend
         </div>
         <div className="related-page">
           <div><small>OPEN SOURCE STACK</small><h3>구현 도구와 라이선스를 비교하려면</h3></div>
-          <Link href="/open-source/">23개 프로젝트 비교하기 ↗</Link>
+          <Link href="/open-source/">24개 프로젝트 비교하기 ↗</Link>
         </div>
         </>}
 
