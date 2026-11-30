@@ -36,6 +36,16 @@
 | [UI Layouts](https://github.com/ui-layouts/uilayouts) | 복사형 컴포넌트·효과·블록 | MIT |
 | [Lottie React](https://github.com/LottieFiles/lottie-react) | Lottie 벡터 모션 재생 | MIT |
 | [Motion UI Design](https://github.com/fliptheweb/motion-ui-design) | 모션 UI 자료 큐레이션 | awesome list |
+| [Motion Prompt](https://github.com/showheyohtaki/motion-prompt) | AI 에이전트에게 모션과 UI 효과를 번호와 이름으로 요청하는 이름 사전 | MIT, Shohei Ohtaki, 2026-12-01 추가 (약 2.6k) |
+
+### Motion Prompt와 마이크로인터랙션
+
+[Motion Prompt](https://showheyohtaki.github.io/motion-prompt/)(갤러리)는 motion, camera, ui, lp, photo, artstyle, diagram 등 여러 팩으로 나뉘며, 요소마다 움직이는 데모, 타이밍과 이징 스펙, 의존성 없는 Canvas 2D 참고 코드가 붙어 있다. 스킬은 `npx skills add showheyohtaki/motion-prompt`로 설치한다.
+
+- `ui` 팩(#049~#072)의 바텀 시트, 토스트, 토글 스위치, 스테퍼, 스켈레톤, 스피너, 배지 등은 이 문서의 Trigger와 Feedback을 시간(예: 0.2초, 0.35초)과 함께 한 문장으로 적는 예시라서, 모바일 마이크로인터랙션 요구를 AI에게 같은 말로 전달하는 공통 어휘로 쓸 수 있다.
+- 다만 데모와 스펙은 시각 효과 중심이므로 위 체크리스트의 실패 상태, `prefers-reduced-motion`, 스크린리더 안내는 따로 정해서 요청해야 한다.
+
+출처: [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt), MIT License, Shohei Ohtaki. 이 레포에는 원본 코드와 이미지를 넣지 않고 링크만 둔다.
 
 > 샘플 저장소의 코드를 이 레포에 복제하지 않고 원문 링크와 평가 메모를 보관한다. 코드 도입 시 각 프로젝트 라이선스를 따른다.
 
