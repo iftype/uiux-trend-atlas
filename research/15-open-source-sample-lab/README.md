@@ -34,6 +34,13 @@
 | 브라우저 E2E | Playwright | Chromium·Firefox·WebKit 단일 API |
 | 컴포넌트 상태 문서 | Storybook + MSW | 격리 상태와 API 실패 재현 |
 | 멀티플랫폼 토큰 | Style Dictionary | 웹·iOS·Android format 변환 |
+| 에이전트로 화면 설계와 비평 | Impeccable | 웹과 iOS, Android 화면용 디자인 스킬 |
+
+## AI 에이전트용 디자인 스킬
+
+- [Impeccable](https://github.com/pbakaus/impeccable) (Paul Bakaus, Apache-2.0, 별표 약 119k, 2026-12-01 GitHub API 기준)은 코딩 에이전트가 프런트엔드와 네이티브 iOS, Android 화면을 설계하고 비평(critique), 감사(audit), 다듬기(polish), 애니메이션까지 하게 해 주는 스킬이다. `shape`, `critique`, `audit`, `polish`, `animate`, `adapt`, `harden`, `onboard` 등 하위 명령을 쓰고, `DESIGN.md`와 `PRODUCT.md`에 프로젝트 디자인 맥락을 남긴다.
+- 모바일 우선 관점에서는 `adapt`(화면 크기와 기기 대응), `harden`(빈 상태, 오류, 긴 텍스트 같은 경계 상태), `audit`(접근성과 성능 점검)을 위 선택 기준의 1차 점검 도구로 쓸 수 있다. 다만 실기기 터치, TalkBack과 VoiceOver, 현장 성능 측정은 사람이 따로 확인한다.
+- 코드와 문서는 복사하지 않고 링크만 둔다.
 
 ## 라이선스 주의
 

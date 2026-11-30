@@ -238,6 +238,7 @@ export const microRepos = [
   { name: "UI Layouts", repo: "ui-layouts/uilayouts", url: "https://github.com/ui-layouts/uilayouts", tag: "React · Tailwind", note: "복사 가능한 컴포넌트·효과·블록", stars: "3.5k+" },
   { name: "Lottie React", repo: "LottieFiles/lottie-react", url: "https://github.com/LottieFiles/lottie-react", tag: "React · Lottie", note: "After Effects 기반 벡터 모션 재생", stars: "790+" },
   { name: "Motion UI Design", repo: "fliptheweb/motion-ui-design", url: "https://github.com/fliptheweb/motion-ui-design", tag: "Awesome list", note: "모션 UI 자료·도구·원칙 큐레이션", stars: "900+" },
+  { name: "Motion Prompt", repo: "showheyohtaki/motion-prompt", url: "https://github.com/showheyohtaki/motion-prompt", tag: "AI prompt / Canvas", note: "UI 팩 #049~#072로 토스트, 스위치, 바텀 시트 모션을 번호와 이름으로 요청", stars: "2.6k+" },
 ];
 
 export const koreanCases = [
