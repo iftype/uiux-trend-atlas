@@ -509,11 +509,27 @@
       "cautions": "토큰 분류·의미 계층·변경 관리 규칙은 팀이 먼저 설계해야 함.",
       "url": "https://github.com/style-dictionary/style-dictionary",
       "archived": false
+    },
+    {
+      "id": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "name": "Impeccable",
+      "category": "AGENT SKILL",
+      "license": "Apache-2.0",
+      "stars": 119432,
+      "latestRelease": "skill-v4.12.0",
+      "pushedAt": "2026-11-30",
+      "verdict": "EVALUATE",
+      "bestFor": "AI 코딩 에이전트로 웹과 iOS, Android 화면을 설계하고 비평, 감사, 다듬기까지 반복",
+      "why": "shape, critique, audit, polish, animate, adapt 같은 하위 명령과 DESIGN.md, PRODUCT.md로 디자인 맥락을 프로젝트에 남긴다.",
+      "cautions": "에이전트 판단은 실기기 터치, 스크린리더, 성능 측정을 대신하지 못하므로 결과를 사람이 검수.",
+      "url": "https://github.com/pbakaus/impeccable",
+      "archived": false
     }
   ],
   "stats": {
-    "projects": 23,
-    "healthy": 23,
+    "projects": 24,
+    "healthy": 24,
     "archived": 0
   }
 }
