@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T08:00:32.899Z",
+  "generatedAt": "2026-12-14T13:58:16.999Z",
   "collectionPolicy": "metadata-only",
   "stats": {
     "catalogSources": 43,
     "feedSources": 30,
     "healthyFeeds": 29,
     "robotsAllowedFeeds": 29,
-    "articles": 170
+    "articles": 168
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://medium.com/airbnb-engineering",
       "feed": "https://medium.com/feed/airbnb-engineering",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:27.489Z",
+      "checkedAt": "2026-12-14T13:58:11.544Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/airbnb-engineering",
         "checks": [
           {
@@ -29,7 +29,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -88,10 +88,10 @@
       "url": "https://engineering.atspotify.com/",
       "feed": "https://engineering.atspotify.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:28.350Z",
+      "checkedAt": "2026-12-14T13:58:11.724Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.542Z",
+        "checkedAt": "2026-12-14T13:58:11.424Z",
         "finalFeedUrl": "https://engineering.atspotify.com/feed",
         "checks": [
           {
@@ -100,7 +100,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.542Z"
+            "checkedAt": "2026-12-14T13:58:11.424Z"
           },
           {
             "origin": "https://engineering.atspotify.com",
@@ -108,7 +108,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.542Z"
+            "checkedAt": "2026-12-14T13:58:11.424Z"
           }
         ]
       },
@@ -132,10 +132,10 @@
       "url": "https://medium.com/uber-design",
       "feed": "https://medium.com/feed/uber-design",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:27.988Z",
+      "checkedAt": "2026-12-14T13:58:12.085Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/uber-design",
         "checks": [
           {
@@ -144,7 +144,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -245,10 +245,10 @@
       "url": "https://medium.com/dropbox-design",
       "feed": "https://medium.com/feed/dropbox-design",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:28.513Z",
+      "checkedAt": "2026-12-14T13:58:12.652Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/dropbox-design",
         "checks": [
           {
@@ -257,7 +257,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -359,10 +359,10 @@
       "url": "https://slack.design/",
       "feed": "https://slack.design/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:27.457Z",
+      "checkedAt": "2026-12-14T13:58:11.355Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.369Z",
+        "checkedAt": "2026-12-14T13:58:11.309Z",
         "finalFeedUrl": "https://slack.design/feed/",
         "checks": [
           {
@@ -371,7 +371,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.369Z"
+            "checkedAt": "2026-12-14T13:58:11.309Z"
           }
         ]
       },
@@ -489,10 +489,10 @@
       "url": "https://microsoft.design/",
       "feed": "https://microsoft.design/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:27.476Z",
+      "checkedAt": "2026-12-14T13:58:11.390Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.378Z",
+        "checkedAt": "2026-12-14T13:58:11.356Z",
         "finalFeedUrl": "https://microsoft.design/feed/",
         "checks": [
           {
@@ -501,11 +501,20 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.378Z"
+            "checkedAt": "2026-12-14T13:58:11.356Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "OpenType to Unicode",
+          "url": "https://microsoft.design/articles/opentype-to-unicode/",
+          "publishedAt": "2026-12-10T17:00:00.000Z",
+          "topics": [
+            "personalization",
+            "microinteractions"
+          ]
+        },
         {
           "title": "Frontier research: Redesigning a UX research organization for the AI era",
           "url": "https://microsoft.design/articles/frontier-research-redesigning-a-ux-research-organization-for-the-ai-era/",
@@ -585,15 +594,6 @@
           "topics": [
             "kinetic-typography"
           ]
-        },
-        {
-          "title": "More than a mark",
-          "url": "https://microsoft.design/articles/more-than-a-mark/",
-          "publishedAt": "2026-10-05T13:00:00.000Z",
-          "topics": [
-            "personalization",
-            "microinteractions"
-          ]
         }
       ]
     },
@@ -604,10 +604,10 @@
       "url": "https://www.intercom.com/blog/design/",
       "feed": "https://www.intercom.com/blog/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:28.239Z",
+      "checkedAt": "2026-12-14T13:58:11.935Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:28.016Z",
+        "checkedAt": "2026-12-14T13:58:11.813Z",
         "finalFeedUrl": "https://www.intercom.com/blog/feed",
         "checks": [
           {
@@ -616,7 +616,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:28.016Z"
+            "checkedAt": "2026-12-14T13:58:11.813Z"
           },
           {
             "origin": "https://www.intercom.com",
@@ -624,7 +624,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:28.016Z"
+            "checkedAt": "2026-12-14T13:58:11.813Z"
           }
         ]
       },
@@ -647,10 +647,10 @@
       "url": "https://blog.duolingo.com/tag/design/",
       "feed": "https://blog.duolingo.com/rss/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:28.042Z",
+      "checkedAt": "2026-12-14T13:58:11.815Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:28.002Z",
+        "checkedAt": "2026-12-14T13:58:11.797Z",
         "finalFeedUrl": "https://blog.duolingo.com/rss/",
         "checks": [
           {
@@ -659,7 +659,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:28.002Z"
+            "checkedAt": "2026-12-14T13:58:11.797Z"
           }
         ]
       },
@@ -672,10 +672,10 @@
       "url": "https://www.canva.dev/blog/engineering/",
       "feed": "https://www.canva.dev/blog/engineering/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:28.587Z",
+      "checkedAt": "2026-12-14T13:58:12.189Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:28.551Z",
+        "checkedAt": "2026-12-14T13:58:12.165Z",
         "finalFeedUrl": "https://www.canva.dev/blog/engineering/feed.xml",
         "checks": [
           {
@@ -684,7 +684,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:28.551Z"
+            "checkedAt": "2026-12-14T13:58:12.165Z"
           }
         ]
       },
@@ -715,10 +715,10 @@
       "url": "https://github.blog/engineering/user-experience/",
       "feed": "https://github.blog/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:28.946Z",
+      "checkedAt": "2026-12-14T13:58:12.352Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:28.906Z",
+        "checkedAt": "2026-12-14T13:58:12.334Z",
         "finalFeedUrl": "https://blog.github.com/feed/",
         "checks": [
           {
@@ -727,7 +727,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:28.803Z"
+            "checkedAt": "2026-12-14T13:58:12.229Z"
           },
           {
             "origin": "https://blog.github.com",
@@ -735,22 +735,11 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:28.906Z"
+            "checkedAt": "2026-12-14T13:58:12.334Z"
           }
         ]
       },
-      "articles": [
-        {
-          "title": "The best things in open source are built together",
-          "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-          "publishedAt": "2026-11-19T16:00:00.000Z",
-          "topics": [
-            "realtime-content",
-            "sustainable-design",
-            "accessibility-performance"
-          ]
-        }
-      ]
+      "articles": []
     },
     {
       "id": "netflix-techblog",
@@ -759,10 +748,10 @@
       "url": "https://netflixtechblog.com/",
       "feed": "https://medium.com/feed/netflix-techblog",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:29.039Z",
+      "checkedAt": "2026-12-14T13:58:13.481Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/netflix-techblog",
         "checks": [
           {
@@ -771,7 +760,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -794,16 +783,6 @@
             "3d-graphics-animation",
             "personalization"
           ]
-        },
-        {
-          "title": "Integrating Netflix’s Foundation Model into Personalization applications",
-          "url": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb",
-          "publishedAt": "2026-10-14T20:02:22.000Z",
-          "topics": [
-            "personalization",
-            "gamification",
-            "microinteractions"
-          ]
         }
       ]
     },
@@ -814,10 +793,10 @@
       "url": "https://medium.com/design-ibm",
       "feed": "https://medium.com/feed/design-ibm",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:29.669Z",
+      "checkedAt": "2026-12-14T13:58:14.092Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/design-ibm",
         "checks": [
           {
@@ -826,7 +805,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -930,10 +909,10 @@
       "url": "https://medium.com/indeed-design",
       "feed": "https://medium.com/feed/indeed-design",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:30.187Z",
+      "checkedAt": "2026-12-14T13:58:14.671Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/indeed-design",
         "checks": [
           {
@@ -942,7 +921,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -1048,10 +1027,10 @@
       "url": "https://medium.com/etsy-design",
       "feed": "https://medium.com/feed/etsy-design",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:30.714Z",
+      "checkedAt": "2026-12-14T13:58:15.254Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/etsy-design",
         "checks": [
           {
@@ -1060,7 +1039,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -1168,11 +1147,11 @@
       "url": "https://www.etsy.com/codeascraft",
       "feed": "https://codeascraft.com/feed/",
       "status": "stale",
-      "checkedAt": "2026-12-07T08:00:29.014Z",
+      "checkedAt": "2026-12-14T13:58:12.472Z",
       "error": "robots.txt policy denied https://codeascraft.com",
       "robots": {
         "status": "blocked",
-        "checkedAt": "2026-12-07T08:00:29.013Z",
+        "checkedAt": "2026-12-14T13:58:12.472Z",
         "finalFeedUrl": "https://codeascraft.com/feed/",
         "checks": [
           {
@@ -1181,7 +1160,7 @@
             "httpStatus": 403,
             "decision": "blocked",
             "reason": "unreachable-or-restricted",
-            "checkedAt": "2026-12-07T08:00:29.013Z"
+            "checkedAt": "2026-12-14T13:58:12.472Z"
           }
         ]
       },
@@ -1194,10 +1173,10 @@
       "url": "https://medium.com/wayfair-design",
       "feed": "https://medium.com/feed/wayfair-design",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:31.421Z",
+      "checkedAt": "2026-12-14T13:58:16.084Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/wayfair-design",
         "checks": [
           {
@@ -1206,7 +1185,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
@@ -1315,10 +1294,10 @@
       "url": "https://engineering.fb.com/",
       "feed": "https://engineering.fb.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:29.136Z",
+      "checkedAt": "2026-12-14T13:58:12.617Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:29.085Z",
+        "checkedAt": "2026-12-14T13:58:12.597Z",
         "finalFeedUrl": "https://engineering.fb.com/feed/",
         "checks": [
           {
@@ -1327,7 +1306,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:29.085Z"
+            "checkedAt": "2026-12-14T13:58:12.597Z"
           }
         ]
       },
@@ -1348,14 +1327,6 @@
             "ar-vr",
             "3d-graphics-animation"
           ]
-        },
-        {
-          "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-          "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
-          "publishedAt": "2026-11-10T17:00:49.000Z",
-          "topics": [
-            "personalization"
-          ]
         }
       ]
     },
@@ -1366,10 +1337,10 @@
       "url": "https://web.dev/",
       "feed": "https://web.dev/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:29.874Z",
+      "checkedAt": "2026-12-14T13:58:13.250Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:29.554Z",
+        "checkedAt": "2026-12-14T13:58:12.923Z",
         "finalFeedUrl": "https://web.dev/static/blog/feed.xml",
         "checks": [
           {
@@ -1378,7 +1349,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:29.554Z"
+            "checkedAt": "2026-12-14T13:58:12.923Z"
           },
           {
             "origin": "https://web.dev",
@@ -1386,7 +1357,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:29.554Z"
+            "checkedAt": "2026-12-14T13:58:12.923Z"
           }
         ]
       },
@@ -1472,10 +1443,10 @@
       "url": "https://developer.chrome.com/",
       "feed": "https://developer.chrome.com/static/blog/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:29.759Z",
+      "checkedAt": "2026-12-14T13:58:13.318Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:29.619Z",
+        "checkedAt": "2026-12-14T13:58:13.165Z",
         "finalFeedUrl": "https://developer.chrome.com/static/blog/feed.xml",
         "checks": [
           {
@@ -1484,7 +1455,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:29.619Z"
+            "checkedAt": "2026-12-14T13:58:13.165Z"
           }
         ]
       },
@@ -1517,10 +1488,10 @@
       "url": "https://webkit.org/blog/",
       "feed": "https://webkit.org/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:30.359Z",
+      "checkedAt": "2026-12-14T13:58:13.539Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:29.910Z",
+        "checkedAt": "2026-12-14T13:58:13.231Z",
         "finalFeedUrl": "https://webkit.org/feed/",
         "checks": [
           {
@@ -1529,7 +1500,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:29.910Z"
+            "checkedAt": "2026-12-14T13:58:13.231Z"
           }
         ]
       },
@@ -1578,15 +1549,6 @@
           "topics": [
             "webview-hybrid"
           ]
-        },
-        {
-          "title": "Blocking Identity Resolution Infrastructure",
-          "url": "https://webkit.org/blog/18438/blocking-identity-resolution-infrastructure/",
-          "publishedAt": "2026-10-19T17:50:24.000Z",
-          "topics": [
-            "biometric-auth",
-            "webview-hybrid"
-          ]
         }
       ]
     },
@@ -1597,10 +1559,10 @@
       "url": "https://developer.mozilla.org/en-US/blog/",
       "feed": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:30.276Z",
+      "checkedAt": "2026-12-14T13:58:13.649Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:30.249Z",
+        "checkedAt": "2026-12-14T13:58:13.637Z",
         "finalFeedUrl": "https://developer.mozilla.org/en-US/blog/rss.xml",
         "checks": [
           {
@@ -1609,7 +1571,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:30.249Z"
+            "checkedAt": "2026-12-14T13:58:13.637Z"
           }
         ]
       },
@@ -1723,10 +1685,10 @@
       "url": "https://hacks.mozilla.org/",
       "feed": "https://hacks.mozilla.org/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:30.545Z",
+      "checkedAt": "2026-12-14T13:58:13.861Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:30.414Z",
+        "checkedAt": "2026-12-14T13:58:13.780Z",
         "finalFeedUrl": "https://hacks.mozilla.org/feed/",
         "checks": [
           {
@@ -1735,7 +1697,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:30.414Z"
+            "checkedAt": "2026-12-14T13:58:13.780Z"
           }
         ]
       },
@@ -1765,10 +1727,10 @@
       "url": "https://blogs.windows.com/msedgedev/",
       "feed": "https://blogs.windows.com/msedgedev/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:30.787Z",
+      "checkedAt": "2026-12-14T13:58:13.989Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:30.752Z",
+        "checkedAt": "2026-12-14T13:58:13.963Z",
         "finalFeedUrl": "https://blogs.windows.com/msedgedev/feed/",
         "checks": [
           {
@@ -1777,7 +1739,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:30.752Z"
+            "checkedAt": "2026-12-14T13:58:13.963Z"
           }
         ]
       },
@@ -1816,10 +1778,10 @@
       "url": "https://android-developers.googleblog.com/",
       "feed": "https://android-developers.googleblog.com/feeds/posts/default",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:32.058Z",
+      "checkedAt": "2026-12-14T13:58:14.829Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:31.850Z",
+        "checkedAt": "2026-12-14T13:58:14.713Z",
         "finalFeedUrl": "https://developer.android.com/static/blog/atom.xml",
         "checks": [
           {
@@ -1828,7 +1790,7 @@
             "httpStatus": 404,
             "decision": "allowed",
             "reason": "not-published",
-            "checkedAt": "2026-12-07T08:00:31.349Z"
+            "checkedAt": "2026-12-14T13:58:14.417Z"
           },
           {
             "origin": "https://developer.android.com",
@@ -1836,7 +1798,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:31.850Z"
+            "checkedAt": "2026-12-14T13:58:14.713Z"
           }
         ]
       },
@@ -1867,10 +1829,10 @@
       "url": "https://www.smashingmagazine.com/",
       "feed": "https://www.smashingmagazine.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:31.211Z",
+      "checkedAt": "2026-12-14T13:58:14.530Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:31.103Z",
+        "checkedAt": "2026-12-14T13:58:14.389Z",
         "finalFeedUrl": "https://www.smashingmagazine.com/feed/",
         "checks": [
           {
@@ -1879,11 +1841,36 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:31.103Z"
+            "checkedAt": "2026-12-14T13:58:14.389Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+          "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "topics": [
+            "sustainable-design"
+          ]
+        },
+        {
+          "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+          "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+          "publishedAt": "2026-12-09T11:00:00.000Z",
+          "topics": [
+            "bold-color"
+          ]
+        },
+        {
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedAt": "2026-12-08T10:00:00.000Z",
+          "topics": [
+            "frontend-platform",
+            "accessibility-performance"
+          ]
+        },
         {
           "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
           "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
@@ -1960,33 +1947,6 @@
             "microinteractions",
             "frontend-platform"
           ]
-        },
-        {
-          "title": "Building A UX ROI Case That Survives The Boardroom",
-          "url": "https://smashingmagazine.com/2026/09/building-ux-roi-case-survives-boardroom/",
-          "publishedAt": "2026-09-11T13:00:00.000Z",
-          "topics": [
-            "frontend-platform",
-            "accessibility-performance"
-          ]
-        },
-        {
-          "title": "The Death Of The Button: Why The Best Interface Is No Interface",
-          "url": "https://smashingmagazine.com/2026/09/death-button-why-best-interface-is-no-interface/",
-          "publishedAt": "2026-09-09T10:00:00.000Z",
-          "topics": [
-            "frontend-platform",
-            "accessibility-performance"
-          ]
-        },
-        {
-          "title": "Rethinking Data Visualisation: A UX Approach To Dashboards That Actually Drives Decisions",
-          "url": "https://smashingmagazine.com/2026/08/rethinking-data-visualisation-ux-approach-dashboards/",
-          "publishedAt": "2026-08-26T13:00:00.000Z",
-          "topics": [
-            "frontend-platform",
-            "accessibility-performance"
-          ]
         }
       ]
     },
@@ -1997,10 +1957,10 @@
       "url": "https://css-tricks.com/",
       "feed": "https://css-tricks.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:31.988Z",
+      "checkedAt": "2026-12-14T13:58:15.112Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:31.288Z",
+        "checkedAt": "2026-12-14T13:58:14.418Z",
         "finalFeedUrl": "https://css-tricks.com/feed/",
         "checks": [
           {
@@ -2009,11 +1969,51 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-07T08:00:31.288Z"
+            "checkedAt": "2026-12-14T13:58:14.418Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Styling and with CSS",
+          "url": "https://css-tricks.com/styling-audio-video-css/",
+          "publishedAt": "2026-12-11T14:41:32.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "::highlight()",
+          "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+          "publishedAt": "2026-12-10T15:11:28.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "7 CSS Features I Use For Writing Concise Code",
+          "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+          "publishedAt": "2026-12-09T15:05:36.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "What’s !important Newsletter #23",
+          "url": "https://css-tricks.com/newsletter/whats-important-23/",
+          "publishedAt": "2026-12-08T14:45:43.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "Let’s Create random() CSS Shapes",
+          "url": "https://css-tricks.com/random-css-shapes/",
+          "publishedAt": "2026-12-07T15:08:32.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
         {
           "title": "Strings in text-overflow: A Win for Truncated Text!",
           "url": "https://css-tricks.com/css-text-overflow-strings/",
@@ -2075,51 +2075,6 @@
             "immersive-scrolling",
             "frontend-platform"
           ]
-        },
-        {
-          "title": "Style Queries as Conditional Modifiers",
-          "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
-          "publishedAt": "2026-11-25T14:06:34.000Z",
-          "topics": [
-            "realtime-content",
-            "microinteractions",
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "Using Fallbacks for a Robust Front-End",
-          "url": "https://css-tricks.com/using-frontend-fallbacks/",
-          "publishedAt": "2026-11-23T14:21:44.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "Dev Material Archive",
-          "url": "https://css-tricks.com/dev-material-archive/",
-          "publishedAt": "2026-11-23T14:18:50.000Z",
-          "topics": [
-            "sustainable-design",
-            "frontend-platform",
-            "accessibility-performance"
-          ]
-        },
-        {
-          "title": "Andy Clarke answers six questions about Standout Designs for the Web",
-          "url": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
-          "publishedAt": "2026-11-20T15:03:47.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "scroll-state()",
-          "url": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-          "publishedAt": "2026-11-19T14:57:54.000Z",
-          "topics": [
-            "immersive-scrolling",
-            "frontend-platform"
-          ]
         }
       ]
     },
@@ -2130,10 +2085,10 @@
       "url": "https://blog.cloudflare.com/",
       "feed": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:31.771Z",
+      "checkedAt": "2026-12-14T13:58:15.045Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:31.705Z",
+        "checkedAt": "2026-12-14T13:58:15.012Z",
         "finalFeedUrl": "https://blog.cloudflare.com/rss/",
         "checks": [
           {
@@ -2142,7 +2097,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-07T08:00:31.705Z"
+            "checkedAt": "2026-12-14T13:58:15.012Z"
           }
         ]
       },
@@ -2164,10 +2119,10 @@
       "url": "https://vercel.com/changelog",
       "feed": "https://vercel.com/changelog/rss",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:32.547Z",
+      "checkedAt": "2026-12-14T13:58:15.320Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:32.251Z",
+        "checkedAt": "2026-12-14T13:58:15.228Z",
         "finalFeedUrl": "https://vercel.com/atom",
         "checks": [
           {
@@ -2176,7 +2131,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:32.251Z"
+            "checkedAt": "2026-12-14T13:58:15.228Z"
           },
           {
             "origin": "https://vercel.com",
@@ -2184,11 +2139,20 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:32.251Z"
+            "checkedAt": "2026-12-14T13:58:15.228Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+          "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+          "publishedAt": "2026-12-07T05:00:00.000Z",
+          "topics": [
+            "realtime-content",
+            "frontend-platform"
+          ]
+        },
         {
           "title": "Parallel web search is free on AI Gateway and eve through January 31",
           "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
@@ -2206,10 +2170,10 @@
       "url": "https://medium.com/pinterest-engineering",
       "feed": "https://medium.com/feed/pinterest-engineering",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:32.053Z",
+      "checkedAt": "2026-12-14T13:58:16.648Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:27.347Z",
+        "checkedAt": "2026-12-14T13:58:11.305Z",
         "finalFeedUrl": "https://medium.com/feed/pinterest-engineering",
         "checks": [
           {
@@ -2218,11 +2182,21 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:27.347Z"
+            "checkedAt": "2026-12-14T13:58:11.305Z"
           }
         ]
       },
-      "articles": []
+      "articles": [
+        {
+          "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+          "url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e",
+          "publishedAt": "2026-12-07T20:01:01.000Z",
+          "topics": [
+            "bold-color",
+            "personalization"
+          ]
+        }
+      ]
     },
     {
       "id": "w3c-wai",
@@ -2231,10 +2205,10 @@
       "url": "https://www.w3.org/WAI/",
       "feed": "https://www.w3.org/WAI/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-07T08:00:32.487Z",
+      "checkedAt": "2026-12-14T13:58:15.452Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-07T08:00:32.455Z",
+        "checkedAt": "2026-12-14T13:58:15.436Z",
         "finalFeedUrl": "https://www.w3.org/WAI/feed.xml",
         "checks": [
           {
@@ -2243,7 +2217,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-07T08:00:32.455Z"
+            "checkedAt": "2026-12-14T13:58:15.436Z"
           }
         ]
       },
@@ -2343,6 +2317,131 @@
     }
   ],
   "articles": [
+    {
+      "title": "Styling and with CSS",
+      "url": "https://css-tricks.com/styling-audio-video-css/",
+      "publishedAt": "2026-12-11T14:41:32.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "topics": [
+        "sustainable-design"
+      ],
+      "sourceId": "smashing-magazine",
+      "source": "Smashing Magazine",
+      "company": "Smashing Media"
+    },
+    {
+      "title": "OpenType to Unicode",
+      "url": "https://microsoft.design/articles/opentype-to-unicode/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "topics": [
+        "personalization",
+        "microinteractions"
+      ],
+      "sourceId": "microsoft-design",
+      "source": "Microsoft Design",
+      "company": "Microsoft"
+    },
+    {
+      "title": "::highlight()",
+      "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "publishedAt": "2026-12-10T15:11:28.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "publishedAt": "2026-12-09T15:05:36.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "topics": [
+        "bold-color"
+      ],
+      "sourceId": "smashing-magazine",
+      "source": "Smashing Magazine",
+      "company": "Smashing Media"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "url": "https://css-tricks.com/newsletter/whats-important-23/",
+      "publishedAt": "2026-12-08T14:45:43.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "topics": [
+        "frontend-platform",
+        "accessibility-performance"
+      ],
+      "sourceId": "smashing-magazine",
+      "source": "Smashing Magazine",
+      "company": "Smashing Media"
+    },
+    {
+      "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
+      "url": "https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e",
+      "publishedAt": "2026-12-07T20:01:01.000Z",
+      "topics": [
+        "bold-color",
+        "personalization"
+      ],
+      "sourceId": "pinterest-engineering",
+      "source": "Pinterest Engineering",
+      "company": "Pinterest"
+    },
+    {
+      "title": "Let’s Create random() CSS Shapes",
+      "url": "https://css-tricks.com/random-css-shapes/",
+      "publishedAt": "2026-12-07T15:08:32.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "realtime-content",
+        "frontend-platform"
+      ],
+      "sourceId": "vercel-changelog",
+      "source": "Vercel Changelog",
+      "company": "Vercel"
+    },
     {
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
@@ -2472,19 +2571,6 @@
       "company": "CSS-Tricks"
     },
     {
-      "title": "Style Queries as Conditional Modifiers",
-      "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
-      "publishedAt": "2026-11-25T14:06:34.000Z",
-      "topics": [
-        "realtime-content",
-        "microinteractions",
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
-    },
-    {
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/",
       "publishedAt": "2026-11-25T14:00:00.000Z",
@@ -2506,66 +2592,6 @@
       "sourceId": "microsoft-design",
       "source": "Microsoft Design",
       "company": "Microsoft"
-    },
-    {
-      "title": "Using Fallbacks for a Robust Front-End",
-      "url": "https://css-tricks.com/using-frontend-fallbacks/",
-      "publishedAt": "2026-11-23T14:21:44.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
-    },
-    {
-      "title": "Dev Material Archive",
-      "url": "https://css-tricks.com/dev-material-archive/",
-      "publishedAt": "2026-11-23T14:18:50.000Z",
-      "topics": [
-        "sustainable-design",
-        "frontend-platform",
-        "accessibility-performance"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
-    },
-    {
-      "title": "Andy Clarke answers six questions about Standout Designs for the Web",
-      "url": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
-      "publishedAt": "2026-11-20T15:03:47.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
-    },
-    {
-      "title": "The best things in open source are built together",
-      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
-      "topics": [
-        "realtime-content",
-        "sustainable-design",
-        "accessibility-performance"
-      ],
-      "sourceId": "github-ux",
-      "source": "GitHub Engineering · UX",
-      "company": "GitHub"
-    },
-    {
-      "title": "scroll-state()",
-      "url": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-      "publishedAt": "2026-11-19T14:57:54.000Z",
-      "topics": [
-        "immersive-scrolling",
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
     },
     {
       "title": "Global Privacy Control (GPC) WebKit API",
@@ -2660,17 +2686,6 @@
       "sourceId": "webkit-blog",
       "source": "WebKit Blog",
       "company": "Apple WebKit"
-    },
-    {
-      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-      "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
-      "publishedAt": "2026-11-10T17:00:49.000Z",
-      "topics": [
-        "personalization"
-      ],
-      "sourceId": "meta-engineering",
-      "source": "Meta Engineering",
-      "company": "Meta"
     },
     {
       "title": "The multiplier effect: How authoring tools can transform web accessibility",
@@ -2848,18 +2863,6 @@
       "company": "Smashing Media"
     },
     {
-      "title": "Blocking Identity Resolution Infrastructure",
-      "url": "https://webkit.org/blog/18438/blocking-identity-resolution-infrastructure/",
-      "publishedAt": "2026-10-19T17:50:24.000Z",
-      "topics": [
-        "biometric-auth",
-        "webview-hybrid"
-      ],
-      "sourceId": "webkit-blog",
-      "source": "WebKit Blog",
-      "company": "Apple WebKit"
-    },
-    {
       "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
       "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf",
       "publishedAt": "2026-10-16T16:01:02.000Z",
@@ -2884,19 +2887,6 @@
       "sourceId": "spotify-engineering",
       "source": "Spotify Engineering",
       "company": "Spotify"
-    },
-    {
-      "title": "Integrating Netflix’s Foundation Model into Personalization applications",
-      "url": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb",
-      "publishedAt": "2026-10-14T20:02:22.000Z",
-      "topics": [
-        "personalization",
-        "gamification",
-        "microinteractions"
-      ],
-      "sourceId": "netflix-techblog",
-      "source": "Netflix TechBlog",
-      "company": "Netflix"
     },
     {
       "title": "CASTLE: training natural language search before the first real query",
@@ -2990,18 +2980,6 @@
       "sourceId": "ibm-design",
       "source": "IBM Design",
       "company": "IBM"
-    },
-    {
-      "title": "More than a mark",
-      "url": "https://microsoft.design/articles/more-than-a-mark/",
-      "publishedAt": "2026-10-05T13:00:00.000Z",
-      "topics": [
-        "personalization",
-        "microinteractions"
-      ],
-      "sourceId": "microsoft-design",
-      "source": "Microsoft Design",
-      "company": "Microsoft"
     },
     {
       "title": "New to the web platform in September",
@@ -3137,18 +3115,6 @@
       "company": "Smashing Media"
     },
     {
-      "title": "Building A UX ROI Case That Survives The Boardroom",
-      "url": "https://smashingmagazine.com/2026/09/building-ux-roi-case-survives-boardroom/",
-      "publishedAt": "2026-09-11T13:00:00.000Z",
-      "topics": [
-        "frontend-platform",
-        "accessibility-performance"
-      ],
-      "sourceId": "smashing-magazine",
-      "source": "Smashing Magazine",
-      "company": "Smashing Media"
-    },
-    {
       "title": "For Review: WCAG 3 Working Draft – September 2026",
       "url": "https://www.w3.org/WAI/news/2026-09-10/wcag3/",
       "publishedAt": "2026-09-10T00:00:00.000Z",
@@ -3159,18 +3125,6 @@
       "sourceId": "w3c-wai",
       "source": "Web Accessibility Initiative",
       "company": "W3C"
-    },
-    {
-      "title": "The Death Of The Button: Why The Best Interface Is No Interface",
-      "url": "https://smashingmagazine.com/2026/09/death-button-why-best-interface-is-no-interface/",
-      "publishedAt": "2026-09-09T10:00:00.000Z",
-      "topics": [
-        "frontend-platform",
-        "accessibility-performance"
-      ],
-      "sourceId": "smashing-magazine",
-      "source": "Smashing Magazine",
-      "company": "Smashing Media"
     },
     {
       "title": "Submit your proposals for Interop 2027",
@@ -3193,18 +3147,6 @@
       "sourceId": "web-dev",
       "source": "web.dev",
       "company": "Google Chrome"
-    },
-    {
-      "title": "Rethinking Data Visualisation: A UX Approach To Dashboards That Actually Drives Decisions",
-      "url": "https://smashingmagazine.com/2026/08/rethinking-data-visualisation-ux-approach-dashboards/",
-      "publishedAt": "2026-08-26T13:00:00.000Z",
-      "topics": [
-        "frontend-platform",
-        "accessibility-performance"
-      ],
-      "sourceId": "smashing-magazine",
-      "source": "Smashing Magazine",
-      "company": "Smashing Media"
     },
     {
       "title": "Project Lighthouse — Part 3: Introducing project-lighthouse-anonymize",
