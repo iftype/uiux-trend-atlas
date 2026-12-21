@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T13:58:16.999Z",
+  "generatedAt": "2026-12-21T05:30:40.405Z",
   "collectionPolicy": "metadata-only",
   "stats": {
     "catalogSources": 43,
     "feedSources": 30,
     "healthyFeeds": 29,
     "robotsAllowedFeeds": 29,
-    "articles": 168
+    "articles": 170
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://medium.com/airbnb-engineering",
       "feed": "https://medium.com/feed/airbnb-engineering",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:11.544Z",
+      "checkedAt": "2026-12-21T05:30:34.567Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/airbnb-engineering",
         "checks": [
           {
@@ -29,7 +29,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -88,10 +88,10 @@
       "url": "https://engineering.atspotify.com/",
       "feed": "https://engineering.atspotify.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:11.724Z",
+      "checkedAt": "2026-12-21T05:30:34.770Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.424Z",
+        "checkedAt": "2026-12-21T05:30:34.437Z",
         "finalFeedUrl": "https://engineering.atspotify.com/feed",
         "checks": [
           {
@@ -100,7 +100,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.424Z"
+            "checkedAt": "2026-12-21T05:30:34.437Z"
           },
           {
             "origin": "https://engineering.atspotify.com",
@@ -108,7 +108,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.424Z"
+            "checkedAt": "2026-12-21T05:30:34.437Z"
           }
         ]
       },
@@ -132,10 +132,10 @@
       "url": "https://medium.com/uber-design",
       "feed": "https://medium.com/feed/uber-design",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:12.085Z",
+      "checkedAt": "2026-12-21T05:30:35.127Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/uber-design",
         "checks": [
           {
@@ -144,7 +144,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -245,10 +245,10 @@
       "url": "https://medium.com/dropbox-design",
       "feed": "https://medium.com/feed/dropbox-design",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:12.652Z",
+      "checkedAt": "2026-12-21T05:30:35.689Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/dropbox-design",
         "checks": [
           {
@@ -257,7 +257,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -359,10 +359,10 @@
       "url": "https://slack.design/",
       "feed": "https://slack.design/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:11.355Z",
+      "checkedAt": "2026-12-21T05:30:34.644Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.309Z",
+        "checkedAt": "2026-12-21T05:30:34.607Z",
         "finalFeedUrl": "https://slack.design/feed/",
         "checks": [
           {
@@ -371,7 +371,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.309Z"
+            "checkedAt": "2026-12-21T05:30:34.607Z"
           }
         ]
       },
@@ -489,10 +489,10 @@
       "url": "https://microsoft.design/",
       "feed": "https://microsoft.design/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:11.390Z",
+      "checkedAt": "2026-12-21T05:30:34.522Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.356Z",
+        "checkedAt": "2026-12-21T05:30:34.445Z",
         "finalFeedUrl": "https://microsoft.design/feed/",
         "checks": [
           {
@@ -501,7 +501,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.356Z"
+            "checkedAt": "2026-12-21T05:30:34.445Z"
           }
         ]
       },
@@ -604,10 +604,10 @@
       "url": "https://www.intercom.com/blog/design/",
       "feed": "https://www.intercom.com/blog/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:11.935Z",
+      "checkedAt": "2026-12-21T05:30:35.239Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.813Z",
+        "checkedAt": "2026-12-21T05:30:35.073Z",
         "finalFeedUrl": "https://www.intercom.com/blog/feed",
         "checks": [
           {
@@ -616,7 +616,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.813Z"
+            "checkedAt": "2026-12-21T05:30:35.073Z"
           },
           {
             "origin": "https://www.intercom.com",
@@ -624,7 +624,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.813Z"
+            "checkedAt": "2026-12-21T05:30:35.073Z"
           }
         ]
       },
@@ -647,10 +647,10 @@
       "url": "https://blog.duolingo.com/tag/design/",
       "feed": "https://blog.duolingo.com/rss/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:11.815Z",
+      "checkedAt": "2026-12-21T05:30:35.103Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.797Z",
+        "checkedAt": "2026-12-21T05:30:35.075Z",
         "finalFeedUrl": "https://blog.duolingo.com/rss/",
         "checks": [
           {
@@ -659,7 +659,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.797Z"
+            "checkedAt": "2026-12-21T05:30:35.075Z"
           }
         ]
       },
@@ -672,10 +672,10 @@
       "url": "https://www.canva.dev/blog/engineering/",
       "feed": "https://www.canva.dev/blog/engineering/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:12.189Z",
+      "checkedAt": "2026-12-21T05:30:35.248Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:12.165Z",
+        "checkedAt": "2026-12-21T05:30:35.215Z",
         "finalFeedUrl": "https://www.canva.dev/blog/engineering/feed.xml",
         "checks": [
           {
@@ -684,7 +684,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:12.165Z"
+            "checkedAt": "2026-12-21T05:30:35.215Z"
           }
         ]
       },
@@ -715,10 +715,10 @@
       "url": "https://github.blog/engineering/user-experience/",
       "feed": "https://github.blog/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:12.352Z",
+      "checkedAt": "2026-12-21T05:30:35.645Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:12.334Z",
+        "checkedAt": "2026-12-21T05:30:35.623Z",
         "finalFeedUrl": "https://blog.github.com/feed/",
         "checks": [
           {
@@ -727,7 +727,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:12.229Z"
+            "checkedAt": "2026-12-21T05:30:35.507Z"
           },
           {
             "origin": "https://blog.github.com",
@@ -735,7 +735,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:12.334Z"
+            "checkedAt": "2026-12-21T05:30:35.623Z"
           }
         ]
       },
@@ -748,10 +748,10 @@
       "url": "https://netflixtechblog.com/",
       "feed": "https://medium.com/feed/netflix-techblog",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.481Z",
+      "checkedAt": "2026-12-21T05:30:36.252Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/netflix-techblog",
         "checks": [
           {
@@ -760,11 +760,19 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Generative Recommendation at Netflix with Semantic IDs",
+          "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+          "publishedAt": "2026-12-19T11:16:31.000Z",
+          "topics": [
+            "personalization"
+          ]
+        },
         {
           "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
           "url": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49",
@@ -772,16 +780,6 @@
           "topics": [
             "personalization",
             "realtime-content"
-          ]
-        },
-        {
-          "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
-          "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf",
-          "publishedAt": "2026-10-16T16:01:02.000Z",
-          "topics": [
-            "realtime-content",
-            "3d-graphics-animation",
-            "personalization"
           ]
         }
       ]
@@ -793,10 +791,10 @@
       "url": "https://medium.com/design-ibm",
       "feed": "https://medium.com/feed/design-ibm",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:14.092Z",
+      "checkedAt": "2026-12-21T05:30:36.792Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/design-ibm",
         "checks": [
           {
@@ -805,7 +803,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -909,10 +907,10 @@
       "url": "https://medium.com/indeed-design",
       "feed": "https://medium.com/feed/indeed-design",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:14.671Z",
+      "checkedAt": "2026-12-21T05:30:37.329Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/indeed-design",
         "checks": [
           {
@@ -921,7 +919,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -1027,10 +1025,10 @@
       "url": "https://medium.com/etsy-design",
       "feed": "https://medium.com/feed/etsy-design",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:15.254Z",
+      "checkedAt": "2026-12-21T05:30:38.117Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/etsy-design",
         "checks": [
           {
@@ -1039,7 +1037,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -1147,11 +1145,11 @@
       "url": "https://www.etsy.com/codeascraft",
       "feed": "https://codeascraft.com/feed/",
       "status": "stale",
-      "checkedAt": "2026-12-14T13:58:12.472Z",
+      "checkedAt": "2026-12-21T05:30:35.835Z",
       "error": "robots.txt policy denied https://codeascraft.com",
       "robots": {
         "status": "blocked",
-        "checkedAt": "2026-12-14T13:58:12.472Z",
+        "checkedAt": "2026-12-21T05:30:35.835Z",
         "finalFeedUrl": "https://codeascraft.com/feed/",
         "checks": [
           {
@@ -1160,7 +1158,7 @@
             "httpStatus": 403,
             "decision": "blocked",
             "reason": "unreachable-or-restricted",
-            "checkedAt": "2026-12-14T13:58:12.472Z"
+            "checkedAt": "2026-12-21T05:30:35.835Z"
           }
         ]
       },
@@ -1173,10 +1171,10 @@
       "url": "https://medium.com/wayfair-design",
       "feed": "https://medium.com/feed/wayfair-design",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:16.084Z",
+      "checkedAt": "2026-12-21T05:30:39.529Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/wayfair-design",
         "checks": [
           {
@@ -1185,7 +1183,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -1294,10 +1292,10 @@
       "url": "https://engineering.fb.com/",
       "feed": "https://engineering.fb.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:12.617Z",
+      "checkedAt": "2026-12-21T05:30:35.909Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:12.597Z",
+        "checkedAt": "2026-12-21T05:30:35.884Z",
         "finalFeedUrl": "https://engineering.fb.com/feed/",
         "checks": [
           {
@@ -1306,7 +1304,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:12.597Z"
+            "checkedAt": "2026-12-21T05:30:35.884Z"
           }
         ]
       },
@@ -1318,15 +1316,6 @@
           "topics": [
             "personalization"
           ]
-        },
-        {
-          "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-          "url": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
-          "publishedAt": "2026-11-18T16:59:38.000Z",
-          "topics": [
-            "ar-vr",
-            "3d-graphics-animation"
-          ]
         }
       ]
     },
@@ -1337,10 +1326,10 @@
       "url": "https://web.dev/",
       "feed": "https://web.dev/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.250Z",
+      "checkedAt": "2026-12-21T05:30:36.608Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:12.923Z",
+        "checkedAt": "2026-12-21T05:30:36.231Z",
         "finalFeedUrl": "https://web.dev/static/blog/feed.xml",
         "checks": [
           {
@@ -1349,7 +1338,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:12.923Z"
+            "checkedAt": "2026-12-21T05:30:36.231Z"
           },
           {
             "origin": "https://web.dev",
@@ -1357,11 +1346,36 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:12.923Z"
+            "checkedAt": "2026-12-21T05:30:36.231Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "New to the web platform in November",
+          "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+          "publishedAt": "2026-12-14T08:00:00.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "New to the web platform in October",
+          "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
+          "publishedAt": "2026-11-02T08:00:00.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "Experimental soft navigation metrics now available in CrUX",
+          "url": "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
+          "publishedAt": "2026-10-13T07:00:00.000Z",
+          "topics": [
+            "personalization",
+            "accessibility-performance"
+          ]
+        },
         {
           "title": "New to the web platform in September",
           "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
@@ -1409,30 +1423,6 @@
           "topics": [
             "frontend-platform"
           ]
-        },
-        {
-          "title": "The Baseline Features audit is now available in Lighthouse",
-          "url": "https://web.dev/blog/baseline-lighthouse-features-audit?hl=en",
-          "publishedAt": "2026-07-27T07:00:00.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "June 2026 Baseline monthly digest",
-          "url": "https://web.dev/blog/baseline-digest-jun-2026?hl=en",
-          "publishedAt": "2026-07-17T07:00:00.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "New to the web platform in June",
-          "url": "https://web.dev/blog/web-platform-06-2026?hl=en",
-          "publishedAt": "2026-06-30T07:00:00.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
         }
       ]
     },
@@ -1443,10 +1433,10 @@
       "url": "https://developer.chrome.com/",
       "feed": "https://developer.chrome.com/static/blog/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.318Z",
+      "checkedAt": "2026-12-21T05:30:36.560Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:13.165Z",
+        "checkedAt": "2026-12-21T05:30:36.390Z",
         "finalFeedUrl": "https://developer.chrome.com/static/blog/feed.xml",
         "checks": [
           {
@@ -1455,27 +1445,61 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:13.165Z"
+            "checkedAt": "2026-12-21T05:30:36.390Z"
           }
         ]
       },
       "articles": [
         {
-          "title": "HTML-in-Canvas updates: Iterating toward a better Web API",
-          "url": "https://developer.chrome.com/blog/html-in-canvas-ot-changes?hl=en",
-          "publishedAt": "2026-09-29T07:00:00.000Z",
+          "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+          "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+          "publishedAt": "2026-12-16T08:00:00.000Z",
           "topics": [
-            "3d-graphics-animation",
-            "personalization",
-            "frontend-platform"
+            "dark-mode"
           ]
         },
         {
-          "title": "New in DevTools - October 2026",
-          "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
-          "publishedAt": "2026-09-22T07:00:00.000Z",
+          "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+          "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
           "topics": [
+            "accessibility-performance"
+          ]
+        },
+        {
+          "title": "What's new in WebGPU (Chrome 157-160)",
+          "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "topics": [
+            "webview-hybrid"
+          ]
+        },
+        {
+          "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
+          "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "topics": [
+            "accessibility-performance"
+          ]
+        },
+        {
+          "title": "CSS Wrapped 2026",
+          "url": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "topics": [
+            "realtime-content",
+            "3d-graphics-animation",
             "sustainable-design",
+            "microinteractions"
+          ]
+        },
+        {
+          "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+          "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "topics": [
+            "microinteractions",
+            "frontend-platform",
             "accessibility-performance"
           ]
         }
@@ -1488,10 +1512,10 @@
       "url": "https://webkit.org/blog/",
       "feed": "https://webkit.org/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.539Z",
+      "checkedAt": "2026-12-21T05:30:37.051Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:13.231Z",
+        "checkedAt": "2026-12-21T05:30:36.617Z",
         "finalFeedUrl": "https://webkit.org/feed/",
         "checks": [
           {
@@ -1500,11 +1524,38 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:13.231Z"
+            "checkedAt": "2026-12-21T05:30:36.617Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Introducing ❮img controls❯ for Spatial Photos and Panoramas",
+          "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+          "publishedAt": "2026-12-18T19:30:08.000Z",
+          "topics": [
+            "ar-vr"
+          ]
+        },
+        {
+          "title": "Threaded Animations in Safari 27.3",
+          "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+          "publishedAt": "2026-12-17T13:00:44.000Z",
+          "topics": [
+            "3d-graphics-animation",
+            "frontend-platform",
+            "webview-hybrid"
+          ]
+        },
+        {
+          "title": "WebKit Features for Safari 27.3",
+          "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+          "publishedAt": "2026-12-14T18:00:29.000Z",
+          "topics": [
+            "frontend-platform",
+            "webview-hybrid"
+          ]
+        },
         {
           "title": "Global Privacy Control (GPC) WebKit API",
           "url": "https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/",
@@ -1522,33 +1573,6 @@
             "ar-vr",
             "frontend-platform"
           ]
-        },
-        {
-          "title": "Introducing Adaptive Dark Mode",
-          "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
-          "publishedAt": "2026-11-03T18:00:35.000Z",
-          "topics": [
-            "dark-mode"
-          ]
-        },
-        {
-          "title": "WebKit Features for Safari 27.2",
-          "url": "https://webkit.org/blog/18515/webkit-features-for-safari-27-2/",
-          "publishedAt": "2026-10-26T18:30:01.000Z",
-          "topics": [
-            "sustainable-design",
-            "frontend-platform",
-            "webview-hybrid",
-            "accessibility-performance"
-          ]
-        },
-        {
-          "title": "WebKit Features for Safari 27.1",
-          "url": "https://webkit.org/blog/18486/webkit-features-for-safari-27-1/",
-          "publishedAt": "2026-10-23T17:00:59.000Z",
-          "topics": [
-            "webview-hybrid"
-          ]
         }
       ]
     },
@@ -1559,10 +1583,10 @@
       "url": "https://developer.mozilla.org/en-US/blog/",
       "feed": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.649Z",
+      "checkedAt": "2026-12-21T05:30:36.988Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:13.637Z",
+        "checkedAt": "2026-12-21T05:30:36.972Z",
         "finalFeedUrl": "https://developer.mozilla.org/en-US/blog/rss.xml",
         "checks": [
           {
@@ -1571,7 +1595,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:13.637Z"
+            "checkedAt": "2026-12-21T05:30:36.972Z"
           }
         ]
       },
@@ -1685,10 +1709,10 @@
       "url": "https://hacks.mozilla.org/",
       "feed": "https://hacks.mozilla.org/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.861Z",
+      "checkedAt": "2026-12-21T05:30:37.232Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:13.780Z",
+        "checkedAt": "2026-12-21T05:30:37.062Z",
         "finalFeedUrl": "https://hacks.mozilla.org/feed/",
         "checks": [
           {
@@ -1697,7 +1721,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:13.780Z"
+            "checkedAt": "2026-12-21T05:30:37.062Z"
           }
         ]
       },
@@ -1727,10 +1751,10 @@
       "url": "https://blogs.windows.com/msedgedev/",
       "feed": "https://blogs.windows.com/msedgedev/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:13.989Z",
+      "checkedAt": "2026-12-21T05:30:37.460Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:13.963Z",
+        "checkedAt": "2026-12-21T05:30:37.426Z",
         "finalFeedUrl": "https://blogs.windows.com/msedgedev/feed/",
         "checks": [
           {
@@ -1739,7 +1763,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:13.963Z"
+            "checkedAt": "2026-12-21T05:30:37.426Z"
           }
         ]
       },
@@ -1759,15 +1783,6 @@
           "topics": [
             "frontend-platform"
           ]
-        },
-        {
-          "title": "New in Edge for developers – Create better components and make your site agent-ready",
-          "url": "https://blogs.windows.com/msedgedev/2026/09/21/new-in-edge-for-developers-create-better-components-and-make-your-site-agent-ready/",
-          "publishedAt": "2026-09-21T16:58:01.000Z",
-          "topics": [
-            "microinteractions",
-            "frontend-platform"
-          ]
         }
       ]
     },
@@ -1778,19 +1793,19 @@
       "url": "https://android-developers.googleblog.com/",
       "feed": "https://android-developers.googleblog.com/feeds/posts/default",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:14.829Z",
+      "checkedAt": "2026-12-21T05:30:38.033Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:14.713Z",
+        "checkedAt": "2026-12-21T05:30:37.887Z",
         "finalFeedUrl": "https://developer.android.com/static/blog/atom.xml",
         "checks": [
           {
             "origin": "https://android-developers.googleblog.com",
             "robotsUrl": "https://android-developers.googleblog.com/robots.txt",
-            "httpStatus": 404,
+            "httpStatus": 200,
             "decision": "allowed",
-            "reason": "not-published",
-            "checkedAt": "2026-12-14T13:58:14.417Z"
+            "reason": "Allow: /",
+            "checkedAt": "2026-12-21T05:30:37.587Z"
           },
           {
             "origin": "https://developer.android.com",
@@ -1798,11 +1813,20 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:14.713Z"
+            "checkedAt": "2026-12-21T05:30:37.887Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Meet the developers shaping the next wave of Android XR apps",
+          "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "topics": [
+            "ar-vr",
+            "gamification"
+          ]
+        },
         {
           "title": "Ship smarter keep rules: How library providers can unblock app-level DEX code optimization",
           "url": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
@@ -1810,14 +1834,6 @@
           "topics": [
             "sustainable-design",
             "accessibility-performance"
-          ]
-        },
-        {
-          "title": "Build for an expanding lineup of Android XR devices with production-ready tools from Android Developer Summit",
-          "url": "https://developer.android.com/blog/posts/build-android-xr-devices-tools",
-          "publishedAt": "2026-11-06T00:00:00.000Z",
-          "topics": [
-            "ar-vr"
           ]
         }
       ]
@@ -1829,10 +1845,10 @@
       "url": "https://www.smashingmagazine.com/",
       "feed": "https://www.smashingmagazine.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:14.530Z",
+      "checkedAt": "2026-12-21T05:30:37.873Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:14.389Z",
+        "checkedAt": "2026-12-21T05:30:37.765Z",
         "finalFeedUrl": "https://www.smashingmagazine.com/feed/",
         "checks": [
           {
@@ -1841,11 +1857,29 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:14.389Z"
+            "checkedAt": "2026-12-21T05:30:37.765Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "The Accessibility Debt Of Vibe Coding",
+          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "topics": [
+            "sustainable-design",
+            "accessibility-performance"
+          ]
+        },
+        {
+          "title": "Debugging Mobile Applications On Real Devices",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+          "publishedAt": "2026-12-15T10:00:00.000Z",
+          "topics": [
+            "frontend-platform",
+            "accessibility-performance"
+          ]
+        },
         {
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
@@ -1929,24 +1963,6 @@
           "topics": [
             "bold-color"
           ]
-        },
-        {
-          "title": "Embracing Playful Imperfection With The CSS `random()` Function",
-          "url": "https://smashingmagazine.com/2026/10/embracing-playful-imperfection-css-random-function/",
-          "publishedAt": "2026-10-20T10:00:00.000Z",
-          "topics": [
-            "kinetic-typography",
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "Stop Treating CSS Container Queries Like Traditional Media Queries",
-          "url": "https://smashingmagazine.com/2026/09/stop-treating-css-container-queries-traditional-media-queries/",
-          "publishedAt": "2026-09-16T13:00:00.000Z",
-          "topics": [
-            "microinteractions",
-            "frontend-platform"
-          ]
         }
       ]
     },
@@ -1957,10 +1973,10 @@
       "url": "https://css-tricks.com/",
       "feed": "https://css-tricks.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:15.112Z",
+      "checkedAt": "2026-12-21T05:30:38.510Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:14.418Z",
+        "checkedAt": "2026-12-21T05:30:37.916Z",
         "finalFeedUrl": "https://css-tricks.com/feed/",
         "checks": [
           {
@@ -1969,11 +1985,37 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-14T13:58:14.418Z"
+            "checkedAt": "2026-12-21T05:30:37.916Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Remixable Scrollytelling With Animation Timelines",
+          "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+          "publishedAt": "2026-12-16T15:12:41.000Z",
+          "topics": [
+            "immersive-scrolling",
+            "3d-graphics-animation",
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "frame-sizing",
+          "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+          "publishedAt": "2026-12-15T14:50:05.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
+        {
+          "title": "Clarifying random() Cache",
+          "url": "https://css-tricks.com/css-random-cache/",
+          "publishedAt": "2026-12-14T14:48:55.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
         {
           "title": "Styling and with CSS",
           "url": "https://css-tricks.com/styling-audio-video-css/",
@@ -2047,34 +2089,6 @@
             "bold-color",
             "frontend-platform"
           ]
-        },
-        {
-          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
-          "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
-          "publishedAt": "2026-11-30T14:51:09.000Z",
-          "topics": [
-            "immersive-scrolling",
-            "3d-graphics-animation",
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "Using light-dark() without getting caught out",
-          "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-          "publishedAt": "2026-11-27T16:01:31.000Z",
-          "topics": [
-            "3d-graphics-animation",
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
-          "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-          "publishedAt": "2026-11-25T15:32:42.000Z",
-          "topics": [
-            "immersive-scrolling",
-            "frontend-platform"
-          ]
         }
       ]
     },
@@ -2085,10 +2099,10 @@
       "url": "https://blog.cloudflare.com/",
       "feed": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:15.045Z",
+      "checkedAt": "2026-12-21T05:30:38.443Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:15.012Z",
+        "checkedAt": "2026-12-21T05:30:38.393Z",
         "finalFeedUrl": "https://blog.cloudflare.com/rss/",
         "checks": [
           {
@@ -2097,7 +2111,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-14T13:58:15.012Z"
+            "checkedAt": "2026-12-21T05:30:38.393Z"
           }
         ]
       },
@@ -2119,10 +2133,10 @@
       "url": "https://vercel.com/changelog",
       "feed": "https://vercel.com/changelog/rss",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:15.320Z",
+      "checkedAt": "2026-12-21T05:30:38.622Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:15.228Z",
+        "checkedAt": "2026-12-21T05:30:38.462Z",
         "finalFeedUrl": "https://vercel.com/atom",
         "checks": [
           {
@@ -2131,7 +2145,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:15.228Z"
+            "checkedAt": "2026-12-21T05:30:38.462Z"
           },
           {
             "origin": "https://vercel.com",
@@ -2139,11 +2153,19 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:15.228Z"
+            "checkedAt": "2026-12-21T05:30:38.462Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Search logs across Vercel projects",
+          "url": "https://vercel.com/changelog/search-your-team-s-logs-across-every-project-in-one-place",
+          "publishedAt": "2026-12-14T10:54:00.000Z",
+          "topics": [
+            "personalization"
+          ]
+        },
         {
           "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
           "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
@@ -2151,14 +2173,6 @@
           "topics": [
             "realtime-content",
             "frontend-platform"
-          ]
-        },
-        {
-          "title": "Parallel web search is free on AI Gateway and eve through January 31",
-          "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
-          "publishedAt": "2026-11-18T05:00:00.000Z",
-          "topics": [
-            "personalization"
           ]
         }
       ]
@@ -2170,10 +2184,10 @@
       "url": "https://medium.com/pinterest-engineering",
       "feed": "https://medium.com/feed/pinterest-engineering",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:16.648Z",
+      "checkedAt": "2026-12-21T05:30:40.054Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:11.305Z",
+        "checkedAt": "2026-12-21T05:30:34.394Z",
         "finalFeedUrl": "https://medium.com/feed/pinterest-engineering",
         "checks": [
           {
@@ -2182,7 +2196,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:11.305Z"
+            "checkedAt": "2026-12-21T05:30:34.394Z"
           }
         ]
       },
@@ -2205,10 +2219,10 @@
       "url": "https://www.w3.org/WAI/",
       "feed": "https://www.w3.org/WAI/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-14T13:58:15.452Z",
+      "checkedAt": "2026-12-21T05:30:38.907Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-14T13:58:15.436Z",
+        "checkedAt": "2026-12-21T05:30:38.883Z",
         "finalFeedUrl": "https://www.w3.org/WAI/feed.xml",
         "checks": [
           {
@@ -2217,7 +2231,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-14T13:58:15.436Z"
+            "checkedAt": "2026-12-21T05:30:38.883Z"
           }
         ]
       },
@@ -2318,6 +2332,179 @@
   ],
   "articles": [
     {
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+      "publishedAt": "2026-12-19T11:16:31.000Z",
+      "topics": [
+        "personalization"
+      ],
+      "sourceId": "netflix-techblog",
+      "source": "Netflix TechBlog",
+      "company": "Netflix"
+    },
+    {
+      "title": "Introducing ❮img controls❯ for Spatial Photos and Panoramas",
+      "url": "https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/",
+      "publishedAt": "2026-12-18T19:30:08.000Z",
+      "topics": [
+        "ar-vr"
+      ],
+      "sourceId": "webkit-blog",
+      "source": "WebKit Blog",
+      "company": "Apple WebKit"
+    },
+    {
+      "title": "Threaded Animations in Safari 27.3",
+      "url": "https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/",
+      "publishedAt": "2026-12-17T13:00:44.000Z",
+      "topics": [
+        "3d-graphics-animation",
+        "frontend-platform",
+        "webview-hybrid"
+      ],
+      "sourceId": "webkit-blog",
+      "source": "WebKit Blog",
+      "company": "Apple WebKit"
+    },
+    {
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "topics": [
+        "sustainable-design",
+        "accessibility-performance"
+      ],
+      "sourceId": "smashing-magazine",
+      "source": "Smashing Magazine",
+      "company": "Smashing Media"
+    },
+    {
+      "title": "Meet the developers shaping the next wave of Android XR apps",
+      "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "topics": [
+        "ar-vr",
+        "gamification"
+      ],
+      "sourceId": "android-developers",
+      "source": "Android Developers Blog",
+      "company": "Google Android"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "publishedAt": "2026-12-16T15:12:41.000Z",
+      "topics": [
+        "immersive-scrolling",
+        "3d-graphics-animation",
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
+      "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "topics": [
+        "dark-mode"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
+    },
+    {
+      "title": "frame-sizing",
+      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "publishedAt": "2026-12-15T14:50:05.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "Debugging Mobile Applications On Real Devices",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "topics": [
+        "frontend-platform",
+        "accessibility-performance"
+      ],
+      "sourceId": "smashing-magazine",
+      "source": "Smashing Magazine",
+      "company": "Smashing Media"
+    },
+    {
+      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+      "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "topics": [
+        "accessibility-performance"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
+    },
+    {
+      "title": "What's new in WebGPU (Chrome 157-160)",
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "topics": [
+        "webview-hybrid"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
+    },
+    {
+      "title": "WebKit Features for Safari 27.3",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "publishedAt": "2026-12-14T18:00:29.000Z",
+      "topics": [
+        "frontend-platform",
+        "webview-hybrid"
+      ],
+      "sourceId": "webkit-blog",
+      "source": "WebKit Blog",
+      "company": "Apple WebKit"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "css-tricks",
+      "source": "CSS-Tricks",
+      "company": "CSS-Tricks"
+    },
+    {
+      "title": "Search logs across Vercel projects",
+      "url": "https://vercel.com/changelog/search-your-team-s-logs-across-every-project-in-one-place",
+      "publishedAt": "2026-12-14T10:54:00.000Z",
+      "topics": [
+        "personalization"
+      ],
+      "sourceId": "vercel-changelog",
+      "source": "Vercel Changelog",
+      "company": "Vercel"
+    },
+    {
+      "title": "New to the web platform in November",
+      "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "web-dev",
+      "source": "web.dev",
+      "company": "Google Chrome"
+    },
+    {
       "title": "Styling and with CSS",
       "url": "https://css-tricks.com/styling-audio-video-css/",
       "publishedAt": "2026-12-11T14:41:32.000Z",
@@ -2327,6 +2514,17 @@
       "sourceId": "css-tricks",
       "source": "CSS-Tricks",
       "company": "CSS-Tricks"
+    },
+    {
+      "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
+      "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "topics": [
+        "accessibility-performance"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
     },
     {
       "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
@@ -2406,6 +2604,33 @@
       "sourceId": "smashing-magazine",
       "source": "Smashing Magazine",
       "company": "Smashing Media"
+    },
+    {
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "topics": [
+        "realtime-content",
+        "3d-graphics-animation",
+        "sustainable-design",
+        "microinteractions"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
+    },
+    {
+      "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+      "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "topics": [
+        "microinteractions",
+        "frontend-platform",
+        "accessibility-performance"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
     },
     {
       "title": "How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments",
@@ -2523,31 +2748,6 @@
       "company": "Smashing Media"
     },
     {
-      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
-      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
-      "publishedAt": "2026-11-30T14:51:09.000Z",
-      "topics": [
-        "immersive-scrolling",
-        "3d-graphics-animation",
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
-    },
-    {
-      "title": "Using light-dark() without getting caught out",
-      "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-      "publishedAt": "2026-11-27T16:01:31.000Z",
-      "topics": [
-        "3d-graphics-animation",
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
-    },
-    {
       "title": "We Have a Design System. So Why Do Our Products Still Drift?",
       "url": "https://medium.com/design-ibm/we-have-a-design-system-so-why-do-our-products-still-drift-f4a7d5fe3983",
       "publishedAt": "2026-11-25T16:55:13.000Z",
@@ -2557,18 +2757,6 @@
       "sourceId": "ibm-design",
       "source": "IBM Design",
       "company": "IBM"
-    },
-    {
-      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
-      "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-      "publishedAt": "2026-11-25T15:32:42.000Z",
-      "topics": [
-        "immersive-scrolling",
-        "frontend-platform"
-      ],
-      "sourceId": "css-tricks",
-      "source": "CSS-Tricks",
-      "company": "CSS-Tricks"
     },
     {
       "title": "Introducing Search for Agents",
@@ -2603,29 +2791,6 @@
       "sourceId": "webkit-blog",
       "source": "WebKit Blog",
       "company": "Apple WebKit"
-    },
-    {
-      "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-      "url": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
-      "publishedAt": "2026-11-18T16:59:38.000Z",
-      "topics": [
-        "ar-vr",
-        "3d-graphics-animation"
-      ],
-      "sourceId": "meta-engineering",
-      "source": "Meta Engineering",
-      "company": "Meta"
-    },
-    {
-      "title": "Parallel web search is free on AI Gateway and eve through January 31",
-      "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
-      "publishedAt": "2026-11-18T05:00:00.000Z",
-      "topics": [
-        "personalization"
-      ],
-      "sourceId": "vercel-changelog",
-      "source": "Vercel Changelog",
-      "company": "Vercel"
     },
     {
       "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
@@ -2712,17 +2877,6 @@
       "company": "Smashing Media"
     },
     {
-      "title": "Build for an expanding lineup of Android XR devices with production-ready tools from Android Developer Summit",
-      "url": "https://developer.android.com/blog/posts/build-android-xr-devices-tools",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "topics": [
-        "ar-vr"
-      ],
-      "sourceId": "android-developers",
-      "source": "Android Developers Blog",
-      "company": "Google Android"
-    },
-    {
       "title": "Making Immersive LLM Chat Experiences More Accessible",
       "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
       "publishedAt": "2026-11-05T13:00:00.000Z",
@@ -2732,17 +2886,6 @@
       "sourceId": "smashing-magazine",
       "source": "Smashing Magazine",
       "company": "Smashing Media"
-    },
-    {
-      "title": "Introducing Adaptive Dark Mode",
-      "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
-      "publishedAt": "2026-11-03T18:00:35.000Z",
-      "topics": [
-        "dark-mode"
-      ],
-      "sourceId": "webkit-blog",
-      "source": "WebKit Blog",
-      "company": "Apple WebKit"
     },
     {
       "title": "Modern CSS Might Make Your Front-End More Complex",
@@ -2765,6 +2908,17 @@
       "sourceId": "microsoft-edge",
       "source": "Microsoft Edge Blog",
       "company": "Microsoft Edge"
+    },
+    {
+      "title": "New to the web platform in October",
+      "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "web-dev",
+      "source": "web.dev",
+      "company": "Google Chrome"
     },
     {
       "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
@@ -2814,62 +2968,12 @@
       "company": "Microsoft"
     },
     {
-      "title": "WebKit Features for Safari 27.2",
-      "url": "https://webkit.org/blog/18515/webkit-features-for-safari-27-2/",
-      "publishedAt": "2026-10-26T18:30:01.000Z",
-      "topics": [
-        "sustainable-design",
-        "frontend-platform",
-        "webview-hybrid",
-        "accessibility-performance"
-      ],
-      "sourceId": "webkit-blog",
-      "source": "WebKit Blog",
-      "company": "Apple WebKit"
-    },
-    {
       "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
       "url": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49",
       "publishedAt": "2026-10-26T16:01:02.000Z",
       "topics": [
         "personalization",
         "realtime-content"
-      ],
-      "sourceId": "netflix-techblog",
-      "source": "Netflix TechBlog",
-      "company": "Netflix"
-    },
-    {
-      "title": "WebKit Features for Safari 27.1",
-      "url": "https://webkit.org/blog/18486/webkit-features-for-safari-27-1/",
-      "publishedAt": "2026-10-23T17:00:59.000Z",
-      "topics": [
-        "webview-hybrid"
-      ],
-      "sourceId": "webkit-blog",
-      "source": "WebKit Blog",
-      "company": "Apple WebKit"
-    },
-    {
-      "title": "Embracing Playful Imperfection With The CSS `random()` Function",
-      "url": "https://smashingmagazine.com/2026/10/embracing-playful-imperfection-css-random-function/",
-      "publishedAt": "2026-10-20T10:00:00.000Z",
-      "topics": [
-        "kinetic-typography",
-        "frontend-platform"
-      ],
-      "sourceId": "smashing-magazine",
-      "source": "Smashing Magazine",
-      "company": "Smashing Media"
-    },
-    {
-      "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
-      "url": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf",
-      "publishedAt": "2026-10-16T16:01:02.000Z",
-      "topics": [
-        "realtime-content",
-        "3d-graphics-animation",
-        "personalization"
       ],
       "sourceId": "netflix-techblog",
       "source": "Netflix TechBlog",
@@ -2935,6 +3039,18 @@
       "sourceId": "microsoft-design",
       "source": "Microsoft Design",
       "company": "Microsoft"
+    },
+    {
+      "title": "Experimental soft navigation metrics now available in CrUX",
+      "url": "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "topics": [
+        "personalization",
+        "accessibility-performance"
+      ],
+      "sourceId": "web-dev",
+      "source": "web.dev",
+      "company": "Google Chrome"
     },
     {
       "title": "Designing Michelangelus",
@@ -3005,19 +3121,6 @@
       "company": "Airbnb"
     },
     {
-      "title": "HTML-in-Canvas updates: Iterating toward a better Web API",
-      "url": "https://developer.chrome.com/blog/html-in-canvas-ot-changes?hl=en",
-      "publishedAt": "2026-09-29T07:00:00.000Z",
-      "topics": [
-        "3d-graphics-animation",
-        "personalization",
-        "frontend-platform"
-      ],
-      "sourceId": "chrome-developers",
-      "source": "Chrome for Developers",
-      "company": "Google Chrome"
-    },
-    {
       "title": "August 2026 Baseline monthly digest",
       "url": "https://web.dev/blog/baseline-digest-aug-2026?hl=en",
       "publishedAt": "2026-09-28T07:00:00.000Z",
@@ -3054,18 +3157,6 @@
       "company": "IBM"
     },
     {
-      "title": "New in DevTools - October 2026",
-      "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
-      "publishedAt": "2026-09-22T07:00:00.000Z",
-      "topics": [
-        "sustainable-design",
-        "accessibility-performance"
-      ],
-      "sourceId": "chrome-developers",
-      "source": "Chrome for Developers",
-      "company": "Google Chrome"
-    },
-    {
       "title": "WCAG 2.2 and 2.1 in French — Authorized translations updated",
       "url": "https://www.w3.org/WAI/news/2026-09-22/wcag-french/",
       "publishedAt": "2026-09-22T00:00:00.000Z",
@@ -3076,18 +3167,6 @@
       "sourceId": "w3c-wai",
       "source": "Web Accessibility Initiative",
       "company": "W3C"
-    },
-    {
-      "title": "New in Edge for developers – Create better components and make your site agent-ready",
-      "url": "https://blogs.windows.com/msedgedev/2026/09/21/new-in-edge-for-developers-create-better-components-and-make-your-site-agent-ready/",
-      "publishedAt": "2026-09-21T16:58:01.000Z",
-      "topics": [
-        "microinteractions",
-        "frontend-platform"
-      ],
-      "sourceId": "microsoft-edge",
-      "source": "Microsoft Edge Blog",
-      "company": "Microsoft Edge"
     },
     {
       "title": "The guest journey, updated in real time: extending Airbnb’s sequence recommender with Chronon",
@@ -3101,18 +3180,6 @@
       "sourceId": "airbnb-engineering",
       "source": "Airbnb Engineering",
       "company": "Airbnb"
-    },
-    {
-      "title": "Stop Treating CSS Container Queries Like Traditional Media Queries",
-      "url": "https://smashingmagazine.com/2026/09/stop-treating-css-container-queries-traditional-media-queries/",
-      "publishedAt": "2026-09-16T13:00:00.000Z",
-      "topics": [
-        "microinteractions",
-        "frontend-platform"
-      ],
-      "sourceId": "smashing-magazine",
-      "source": "Smashing Magazine",
-      "company": "Smashing Media"
     },
     {
       "title": "For Review: WCAG 3 Working Draft – September 2026",
@@ -3183,17 +3250,6 @@
       "company": "Google Chrome"
     },
     {
-      "title": "The Baseline Features audit is now available in Lighthouse",
-      "url": "https://web.dev/blog/baseline-lighthouse-features-audit?hl=en",
-      "publishedAt": "2026-07-27T07:00:00.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "web-dev",
-      "source": "web.dev",
-      "company": "Google Chrome"
-    },
-    {
       "title": "WCAG Evaluation Methodology (WCAG-EM) 2.0 — Note Published",
       "url": "https://www.w3.org/WAI/news/2026-07-23/wcag-em-2/",
       "publishedAt": "2026-07-23T00:00:00.000Z",
@@ -3218,17 +3274,6 @@
       "company": "Slack"
     },
     {
-      "title": "June 2026 Baseline monthly digest",
-      "url": "https://web.dev/blog/baseline-digest-jun-2026?hl=en",
-      "publishedAt": "2026-07-17T07:00:00.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "web-dev",
-      "source": "web.dev",
-      "company": "Google Chrome"
-    },
-    {
       "title": "We Didn’t Teach Our Designers AI: We Built a Place Where They Could Learn It Together",
       "url": "https://slack.design/articles/we-didnt-teach-our-designers-ai-we-built-a-place-where-they-could-learn-it-together/",
       "publishedAt": "2026-07-08T09:00:10.000Z",
@@ -3238,17 +3283,6 @@
       "sourceId": "slack-design",
       "source": "Slack Design",
       "company": "Slack"
-    },
-    {
-      "title": "New to the web platform in June",
-      "url": "https://web.dev/blog/web-platform-06-2026?hl=en",
-      "publishedAt": "2026-06-30T07:00:00.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "web-dev",
-      "source": "web.dev",
-      "company": "Google Chrome"
     },
     {
       "title": "Conversation design: How to make your AI Agent communicate like your team",
