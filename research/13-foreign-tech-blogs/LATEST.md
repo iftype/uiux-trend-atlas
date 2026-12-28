@@ -1,22 +1,26 @@
 # Latest Foreign UI/UX Articles
 
-자동 갱신: **2026-12-21** · 정상 피드 **29/30** · robots 허용 **29/30** · 수집 글 **170개**
+자동 갱신: **2026-12-28** · 정상 피드 **27/30** · robots 허용 **28/30** · 수집 글 **169개**
 
 > 이 문서는 GitHub Actions가 공식 RSS/Atom 피드의 제목·링크·발행일만 수집해 생성합니다. 본문은 복제하지 않습니다.
 
 | 발행일 | 출처 | 글 | 연결 주제 |
 |---|---|---|---|
+| 2026-12-24 | Vercel Changelog | [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents) | `frontend-platform` `accessibility-performance` |
+| 2026-12-23 | Vercel Changelog | [Vercel Drives are now accessible without a Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox) | `sustainable-design` |
+| 2026-12-22 | Smashing Magazine | [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/) | `personalization` |
 | 2026-12-19 | Netflix TechBlog | [Generative Recommendation at Netflix with Semantic IDs](https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4) | `personalization` |
 | 2026-12-18 | WebKit Blog | [Introducing ❮img controls❯ for Spatial Photos and Panoramas](https://webkit.org/blog/18691/introducing-img-controls-for-spatial-photos-and-panoramas/) | `ar-vr` |
 | 2026-12-17 | WebKit Blog | [Threaded Animations in Safari 27.3](https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/) | `3d-graphics-animation` `frontend-platform` `webview-hybrid` |
+| 2026-12-17 | Chrome for Developers | [Polyfill view transitions with view-transitions-mock](https://developer.chrome.com/blog/view-transitions-mock?hl=en) | `frontend-platform` |
 | 2026-12-17 | Smashing Magazine | [The Accessibility Debt Of Vibe Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/) | `sustainable-design` `accessibility-performance` |
 | 2026-12-17 | Android Developers Blog | [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) | `ar-vr` `gamification` |
 | 2026-12-16 | CSS-Tricks | [Remixable Scrollytelling With Animation Timelines](https://css-tricks.com/scrollytelling-css-animation-timelines/) | `immersive-scrolling` `3d-graphics-animation` `frontend-platform` |
 | 2026-12-16 | Chrome for Developers | [Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more](https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en) | `dark-mode` |
 | 2026-12-15 | CSS-Tricks | [frame-sizing](https://css-tricks.com/almanac/properties/f/frame-sizing/) | `frontend-platform` |
 | 2026-12-15 | Smashing Magazine | [Debugging Mobile Applications On Real Devices](https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/) | `frontend-platform` `accessibility-performance` |
-| 2026-12-15 | Chrome for Developers | [Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents](https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en) | `accessibility-performance` |
 | 2026-12-15 | Chrome for Developers | [What's new in WebGPU (Chrome 157-160)](https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en) | `webview-hybrid` |
+| 2026-12-15 | Chrome for Developers | [Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents](https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en) | `accessibility-performance` |
 | 2026-12-14 | WebKit Blog | [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/) | `frontend-platform` `webview-hybrid` |
 | 2026-12-14 | CSS-Tricks | [Clarifying random() Cache](https://css-tricks.com/css-random-cache/) | `frontend-platform` |
 | 2026-12-14 | Vercel Changelog | [Search logs across Vercel projects](https://vercel.com/changelog/search-your-team-s-logs-across-every-project-in-one-place) | `personalization` |
@@ -30,8 +34,8 @@
 | 2026-12-09 | Smashing Magazine | [Meet Maturing Design Systems, A Brand-New Smashing Book](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/) | `bold-color` |
 | 2026-12-08 | CSS-Tricks | [What’s !important Newsletter #23](https://css-tricks.com/newsletter/whats-important-23/) | `frontend-platform` |
 | 2026-12-08 | Smashing Magazine | [How To Make Your Design System Documentation AI-Ready](https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/) | `frontend-platform` `accessibility-performance` |
-| 2026-12-08 | Chrome for Developers | [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026?hl=en) | `realtime-content` `3d-graphics-animation` `sustainable-design` `microinteractions` |
 | 2026-12-08 | Chrome for Developers | [Steer your coding agent from Chrome DevTools with agent context comments](https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en) | `microinteractions` `frontend-platform` `accessibility-performance` |
+| 2026-12-08 | Chrome for Developers | [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026?hl=en) | `realtime-content` `3d-graphics-animation` `sustainable-design` `microinteractions` |
 | 2026-12-07 | Pinterest Engineering | [How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments](https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e) | `bold-color` `personalization` |
 | 2026-12-07 | CSS-Tricks | [Let’s Create random() CSS Shapes](https://css-tricks.com/random-css-shapes/) | `frontend-platform` |
 | 2026-12-07 | Vercel Changelog | [Stream a Vercel Sandbox desktop to your browser or chat client](https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client) | `realtime-content` `frontend-platform` |
@@ -43,10 +47,8 @@
 | 2026-12-01 | CSS-Tricks | [alpha()](https://css-tricks.com/almanac/functions/a/alpha/) | `bold-color` `frontend-platform` |
 | 2026-12-01 | Smashing Magazine | [Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/) | `frontend-platform` |
 | 2026-11-25 | IBM Design | [We Have a Design System. So Why Do Our Products Still Drift?](https://medium.com/design-ibm/we-have-a-design-system-so-why-do-our-products-still-drift-f4a7d5fe3983) | `microinteractions` |
-| 2026-11-25 | Cloudflare Blog | [Introducing Search for Agents](https://blog.cloudflare.com/search-for-agents/) | `personalization` |
 | 2026-11-24 | Microsoft Design | [The art of playing a supporting role](https://microsoft.design/articles/the-art-of-playing-a-supporting-role/) | `kinetic-typography` `microinteractions` |
 | 2026-11-18 | WebKit Blog | [Global Privacy Control (GPC) WebKit API](https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/) | `webview-hybrid` |
-| 2026-11-17 | Microsoft Edge Blog | [Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations](https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/) | `frontend-platform` |
 | 2026-11-17 | Smashing Magazine | [Meet AI 2027 Conference (Dec 1)](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/) | `frontend-platform` `accessibility-performance` |
 | 2026-11-17 | Smashing Magazine | [AI Sped Up The Build: How Can Accessibility Testing Keep Up?](https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/) | `sustainable-design` `accessibility-performance` |
 | 2026-11-17 | Android Developers Blog | [Ship smarter keep rules: How library providers can unblock app-level DEX code optimization](https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization) | `sustainable-design` `accessibility-performance` |
@@ -55,13 +57,10 @@
 | 2026-11-06 | Smashing Magazine | [A New Community For In-House UX People](https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/) | `frontend-platform` `accessibility-performance` |
 | 2026-11-05 | Smashing Magazine | [Making Immersive LLM Chat Experiences More Accessible](https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/) | `sustainable-design` |
 | 2026-11-03 | Smashing Magazine | [Modern CSS Might Make Your Front-End More Complex](https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/) | `frontend-platform` |
-| 2026-11-02 | Microsoft Edge Blog | [Client-side threat detection: how Scareware blocker uncovered malicious notification abuse](https://blogs.windows.com/msedgedev/2026/11/02/client-side-threat-detection-how-scareware-blocker-uncovered-malicious-notification-abuse/) | `frontend-platform` |
 | 2026-11-02 | web.dev | [New to the web platform in October](https://web.dev/blog/web-platform-10-2026?hl=en) | `frontend-platform` |
-| 2026-10-31 | Smashing Magazine | [A Spark Of Color In November’s Gray (2026 Wallpapers Edition)](https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/) | `bold-color` |
 | 2026-10-28 | Microsoft Design | [Real enough? Synthetic users, synthetic data, and the limits of simulation](https://microsoft.design/articles/synthetic-users/) | `personalization` `microinteractions` |
 | 2026-10-28 | Microsoft Design | [Fluency and experience: How UX researchers across career stages are experiencing AI](https://microsoft.design/articles/uxr-experience/) | `personalization` `microinteractions` |
 | 2026-10-28 | Microsoft Design | [Faster, not lighter: Living with AI brain fry](https://microsoft.design/articles/faster-not-lighter-living-with-ai-brain-fry/) | `personalization` `microinteractions` |
-| 2026-10-26 | Netflix TechBlog | [Multi‑Ratio Video Resizing for Mobile Feed and Marketing](https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49) | `personalization` `realtime-content` |
 | 2026-10-16 | Spotify Engineering | [Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM](https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/) | `realtime-content` `personalization` `microinteractions` |
 | 2026-10-13 | Airbnb Engineering | [CASTLE: training natural language search before the first real query](https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828) | `personalization` `accessibility-performance` |
 | 2026-10-13 | Microsoft Design | [Promptcraft](https://microsoft.design/articles/promptcraft/) | `personalization` `microinteractions` |
@@ -181,33 +180,33 @@
 
 | 출처 | 상태 | robots.txt | 확인 시각 |
 |---|---|---|---|
-| [Airbnb Engineering](https://medium.com/airbnb-engineering) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Spotify Engineering](https://engineering.atspotify.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Uber Design](https://medium.com/uber-design) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Dropbox Design](https://medium.com/dropbox-design) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Slack Design](https://slack.design/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Microsoft Design](https://microsoft.design/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Intercom Design & Product](https://www.intercom.com/blog/design/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Duolingo Design](https://blog.duolingo.com/tag/design/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Canva Engineering](https://www.canva.dev/blog/engineering/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [GitHub Engineering · UX](https://github.blog/engineering/user-experience/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Netflix TechBlog](https://netflixtechblog.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [IBM Design](https://medium.com/design-ibm) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Indeed Design](https://medium.com/indeed-design) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Etsy Design](https://medium.com/etsy-design) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Code as Craft](https://www.etsy.com/codeascraft) | stale | blocked | 2026-12-21 05:30 UTC |
-| [Wayfair Design](https://medium.com/wayfair-design) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Meta Engineering](https://engineering.fb.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [web.dev](https://web.dev/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Chrome for Developers](https://developer.chrome.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [WebKit Blog](https://webkit.org/blog/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [MDN Blog](https://developer.mozilla.org/en-US/blog/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Mozilla Hacks](https://hacks.mozilla.org/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Microsoft Edge Blog](https://blogs.windows.com/msedgedev/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Android Developers Blog](https://android-developers.googleblog.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Smashing Magazine](https://www.smashingmagazine.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [CSS-Tricks](https://css-tricks.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Cloudflare Blog](https://blog.cloudflare.com/) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Vercel Changelog](https://vercel.com/changelog) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Pinterest Engineering](https://medium.com/pinterest-engineering) | ok | allowed | 2026-12-21 05:30 UTC |
-| [Web Accessibility Initiative](https://www.w3.org/WAI/) | ok | allowed | 2026-12-21 05:30 UTC |
+| [Airbnb Engineering](https://medium.com/airbnb-engineering) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Spotify Engineering](https://engineering.atspotify.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Uber Design](https://medium.com/uber-design) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Dropbox Design](https://medium.com/dropbox-design) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Slack Design](https://slack.design/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Microsoft Design](https://microsoft.design/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Intercom Design & Product](https://www.intercom.com/blog/design/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Duolingo Design](https://blog.duolingo.com/tag/design/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Canva Engineering](https://www.canva.dev/blog/engineering/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [GitHub Engineering · UX](https://github.blog/engineering/user-experience/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Netflix TechBlog](https://netflixtechblog.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [IBM Design](https://medium.com/design-ibm) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Indeed Design](https://medium.com/indeed-design) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Etsy Design](https://medium.com/etsy-design) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Code as Craft](https://www.etsy.com/codeascraft) | stale | blocked | 2026-12-28 06:17 UTC |
+| [Wayfair Design](https://medium.com/wayfair-design) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Meta Engineering](https://engineering.fb.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [web.dev](https://web.dev/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Chrome for Developers](https://developer.chrome.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [WebKit Blog](https://webkit.org/blog/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [MDN Blog](https://developer.mozilla.org/en-US/blog/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Mozilla Hacks](https://hacks.mozilla.org/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Microsoft Edge Blog](https://blogs.windows.com/msedgedev/) | stale | blocked | 2026-12-28 06:17 UTC |
+| [Android Developers Blog](https://android-developers.googleblog.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Smashing Magazine](https://www.smashingmagazine.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [CSS-Tricks](https://css-tricks.com/) | stale | allowed | 2026-12-28 06:17 UTC |
+| [Cloudflare Blog](https://blog.cloudflare.com/) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Vercel Changelog](https://vercel.com/changelog) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Pinterest Engineering](https://medium.com/pinterest-engineering) | ok | allowed | 2026-12-28 06:17 UTC |
+| [Web Accessibility Initiative](https://www.w3.org/WAI/) | ok | allowed | 2026-12-28 06:17 UTC |

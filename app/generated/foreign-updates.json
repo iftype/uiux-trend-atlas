@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T05:30:40.405Z",
+  "generatedAt": "2026-12-28T06:17:16.914Z",
   "collectionPolicy": "metadata-only",
   "stats": {
     "catalogSources": 43,
     "feedSources": 30,
-    "healthyFeeds": 29,
-    "robotsAllowedFeeds": 29,
-    "articles": 170
+    "healthyFeeds": 27,
+    "robotsAllowedFeeds": 28,
+    "articles": 169
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://medium.com/airbnb-engineering",
       "feed": "https://medium.com/feed/airbnb-engineering",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:34.567Z",
+      "checkedAt": "2026-12-28T06:17:10.530Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/airbnb-engineering",
         "checks": [
           {
@@ -29,7 +29,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -88,10 +88,10 @@
       "url": "https://engineering.atspotify.com/",
       "feed": "https://engineering.atspotify.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:34.770Z",
+      "checkedAt": "2026-12-28T06:17:10.705Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.437Z",
+        "checkedAt": "2026-12-28T06:17:10.445Z",
         "finalFeedUrl": "https://engineering.atspotify.com/feed",
         "checks": [
           {
@@ -100,7 +100,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.437Z"
+            "checkedAt": "2026-12-28T06:17:10.445Z"
           },
           {
             "origin": "https://engineering.atspotify.com",
@@ -108,7 +108,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.437Z"
+            "checkedAt": "2026-12-28T06:17:10.445Z"
           }
         ]
       },
@@ -132,10 +132,10 @@
       "url": "https://medium.com/uber-design",
       "feed": "https://medium.com/feed/uber-design",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.127Z",
+      "checkedAt": "2026-12-28T06:17:11.295Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/uber-design",
         "checks": [
           {
@@ -144,7 +144,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -245,10 +245,10 @@
       "url": "https://medium.com/dropbox-design",
       "feed": "https://medium.com/feed/dropbox-design",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.689Z",
+      "checkedAt": "2026-12-28T06:17:12.069Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/dropbox-design",
         "checks": [
           {
@@ -257,7 +257,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -359,10 +359,10 @@
       "url": "https://slack.design/",
       "feed": "https://slack.design/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:34.644Z",
+      "checkedAt": "2026-12-28T06:17:10.378Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.607Z",
+        "checkedAt": "2026-12-28T06:17:10.336Z",
         "finalFeedUrl": "https://slack.design/feed/",
         "checks": [
           {
@@ -371,7 +371,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.607Z"
+            "checkedAt": "2026-12-28T06:17:10.336Z"
           }
         ]
       },
@@ -489,10 +489,10 @@
       "url": "https://microsoft.design/",
       "feed": "https://microsoft.design/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:34.522Z",
+      "checkedAt": "2026-12-28T06:17:10.423Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.445Z",
+        "checkedAt": "2026-12-28T06:17:10.390Z",
         "finalFeedUrl": "https://microsoft.design/feed/",
         "checks": [
           {
@@ -501,7 +501,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.445Z"
+            "checkedAt": "2026-12-28T06:17:10.390Z"
           }
         ]
       },
@@ -604,10 +604,10 @@
       "url": "https://www.intercom.com/blog/design/",
       "feed": "https://www.intercom.com/blog/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.239Z",
+      "checkedAt": "2026-12-28T06:17:10.921Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:35.073Z",
+        "checkedAt": "2026-12-28T06:17:10.812Z",
         "finalFeedUrl": "https://www.intercom.com/blog/feed",
         "checks": [
           {
@@ -616,7 +616,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.073Z"
+            "checkedAt": "2026-12-28T06:17:10.812Z"
           },
           {
             "origin": "https://www.intercom.com",
@@ -624,7 +624,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.073Z"
+            "checkedAt": "2026-12-28T06:17:10.812Z"
           }
         ]
       },
@@ -647,10 +647,10 @@
       "url": "https://blog.duolingo.com/tag/design/",
       "feed": "https://blog.duolingo.com/rss/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.103Z",
+      "checkedAt": "2026-12-28T06:17:10.840Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:35.075Z",
+        "checkedAt": "2026-12-28T06:17:10.815Z",
         "finalFeedUrl": "https://blog.duolingo.com/rss/",
         "checks": [
           {
@@ -659,7 +659,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.075Z"
+            "checkedAt": "2026-12-28T06:17:10.815Z"
           }
         ]
       },
@@ -672,10 +672,10 @@
       "url": "https://www.canva.dev/blog/engineering/",
       "feed": "https://www.canva.dev/blog/engineering/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.248Z",
+      "checkedAt": "2026-12-28T06:17:11.202Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:35.215Z",
+        "checkedAt": "2026-12-28T06:17:11.171Z",
         "finalFeedUrl": "https://www.canva.dev/blog/engineering/feed.xml",
         "checks": [
           {
@@ -684,7 +684,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.215Z"
+            "checkedAt": "2026-12-28T06:17:11.171Z"
           }
         ]
       },
@@ -715,10 +715,10 @@
       "url": "https://github.blog/engineering/user-experience/",
       "feed": "https://github.blog/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.645Z",
+      "checkedAt": "2026-12-28T06:17:11.319Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:35.623Z",
+        "checkedAt": "2026-12-28T06:17:11.300Z",
         "finalFeedUrl": "https://blog.github.com/feed/",
         "checks": [
           {
@@ -727,7 +727,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.507Z"
+            "checkedAt": "2026-12-28T06:17:11.259Z"
           },
           {
             "origin": "https://blog.github.com",
@@ -735,7 +735,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.623Z"
+            "checkedAt": "2026-12-28T06:17:11.300Z"
           }
         ]
       },
@@ -748,10 +748,10 @@
       "url": "https://netflixtechblog.com/",
       "feed": "https://medium.com/feed/netflix-techblog",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:36.252Z",
+      "checkedAt": "2026-12-28T06:17:12.652Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/netflix-techblog",
         "checks": [
           {
@@ -760,7 +760,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -772,15 +772,6 @@
           "topics": [
             "personalization"
           ]
-        },
-        {
-          "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
-          "url": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49",
-          "publishedAt": "2026-10-26T16:01:02.000Z",
-          "topics": [
-            "personalization",
-            "realtime-content"
-          ]
         }
       ]
     },
@@ -791,10 +782,10 @@
       "url": "https://medium.com/design-ibm",
       "feed": "https://medium.com/feed/design-ibm",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:36.792Z",
+      "checkedAt": "2026-12-28T06:17:13.196Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/design-ibm",
         "checks": [
           {
@@ -803,7 +794,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -907,10 +898,10 @@
       "url": "https://medium.com/indeed-design",
       "feed": "https://medium.com/feed/indeed-design",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:37.329Z",
+      "checkedAt": "2026-12-28T06:17:14.175Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/indeed-design",
         "checks": [
           {
@@ -919,7 +910,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -1025,10 +1016,10 @@
       "url": "https://medium.com/etsy-design",
       "feed": "https://medium.com/feed/etsy-design",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:38.117Z",
+      "checkedAt": "2026-12-28T06:17:15.175Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/etsy-design",
         "checks": [
           {
@@ -1037,7 +1028,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -1145,11 +1136,11 @@
       "url": "https://www.etsy.com/codeascraft",
       "feed": "https://codeascraft.com/feed/",
       "status": "stale",
-      "checkedAt": "2026-12-21T05:30:35.835Z",
+      "checkedAt": "2026-12-28T06:17:11.464Z",
       "error": "robots.txt policy denied https://codeascraft.com",
       "robots": {
         "status": "blocked",
-        "checkedAt": "2026-12-21T05:30:35.835Z",
+        "checkedAt": "2026-12-28T06:17:11.464Z",
         "finalFeedUrl": "https://codeascraft.com/feed/",
         "checks": [
           {
@@ -1158,7 +1149,7 @@
             "httpStatus": 403,
             "decision": "blocked",
             "reason": "unreachable-or-restricted",
-            "checkedAt": "2026-12-21T05:30:35.835Z"
+            "checkedAt": "2026-12-28T06:17:11.464Z"
           }
         ]
       },
@@ -1171,10 +1162,10 @@
       "url": "https://medium.com/wayfair-design",
       "feed": "https://medium.com/feed/wayfair-design",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:39.529Z",
+      "checkedAt": "2026-12-28T06:17:16.015Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/wayfair-design",
         "checks": [
           {
@@ -1183,7 +1174,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -1292,10 +1283,10 @@
       "url": "https://engineering.fb.com/",
       "feed": "https://engineering.fb.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:35.909Z",
+      "checkedAt": "2026-12-28T06:17:11.617Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:35.884Z",
+        "checkedAt": "2026-12-28T06:17:11.597Z",
         "finalFeedUrl": "https://engineering.fb.com/feed/",
         "checks": [
           {
@@ -1304,7 +1295,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:35.884Z"
+            "checkedAt": "2026-12-28T06:17:11.597Z"
           }
         ]
       },
@@ -1326,10 +1317,10 @@
       "url": "https://web.dev/",
       "feed": "https://web.dev/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:36.608Z",
+      "checkedAt": "2026-12-28T06:17:12.288Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:36.231Z",
+        "checkedAt": "2026-12-28T06:17:11.897Z",
         "finalFeedUrl": "https://web.dev/static/blog/feed.xml",
         "checks": [
           {
@@ -1338,7 +1329,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:36.231Z"
+            "checkedAt": "2026-12-28T06:17:11.897Z"
           },
           {
             "origin": "https://web.dev",
@@ -1346,7 +1337,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:36.231Z"
+            "checkedAt": "2026-12-28T06:17:11.897Z"
           }
         ]
       },
@@ -1433,10 +1424,10 @@
       "url": "https://developer.chrome.com/",
       "feed": "https://developer.chrome.com/static/blog/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:36.560Z",
+      "checkedAt": "2026-12-28T06:17:12.297Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:36.390Z",
+        "checkedAt": "2026-12-28T06:17:12.026Z",
         "finalFeedUrl": "https://developer.chrome.com/static/blog/feed.xml",
         "checks": [
           {
@@ -1445,25 +1436,25 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:36.390Z"
+            "checkedAt": "2026-12-28T06:17:12.026Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Polyfill view transitions with view-transitions-mock",
+          "url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "topics": [
+            "frontend-platform"
+          ]
+        },
         {
           "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
           "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
           "publishedAt": "2026-12-16T08:00:00.000Z",
           "topics": [
             "dark-mode"
-          ]
-        },
-        {
-          "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-          "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-          "publishedAt": "2026-12-15T08:00:00.000Z",
-          "topics": [
-            "accessibility-performance"
           ]
         },
         {
@@ -1475,10 +1466,28 @@
           ]
         },
         {
+          "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+          "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "topics": [
+            "accessibility-performance"
+          ]
+        },
+        {
           "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
           "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
           "publishedAt": "2026-12-11T08:00:00.000Z",
           "topics": [
+            "accessibility-performance"
+          ]
+        },
+        {
+          "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+          "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "topics": [
+            "microinteractions",
+            "frontend-platform",
             "accessibility-performance"
           ]
         },
@@ -1492,16 +1501,6 @@
             "sustainable-design",
             "microinteractions"
           ]
-        },
-        {
-          "title": "Steer your coding agent from Chrome DevTools with agent context comments",
-          "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
-          "publishedAt": "2026-12-08T08:00:00.000Z",
-          "topics": [
-            "microinteractions",
-            "frontend-platform",
-            "accessibility-performance"
-          ]
         }
       ]
     },
@@ -1512,10 +1511,10 @@
       "url": "https://webkit.org/blog/",
       "feed": "https://webkit.org/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:37.051Z",
+      "checkedAt": "2026-12-28T06:17:12.656Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:36.617Z",
+        "checkedAt": "2026-12-28T06:17:12.275Z",
         "finalFeedUrl": "https://webkit.org/feed/",
         "checks": [
           {
@@ -1524,7 +1523,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:36.617Z"
+            "checkedAt": "2026-12-28T06:17:12.275Z"
           }
         ]
       },
@@ -1583,10 +1582,10 @@
       "url": "https://developer.mozilla.org/en-US/blog/",
       "feed": "https://developer.mozilla.org/en-US/blog/rss.xml",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:36.988Z",
+      "checkedAt": "2026-12-28T06:17:12.688Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:36.972Z",
+        "checkedAt": "2026-12-28T06:17:12.672Z",
         "finalFeedUrl": "https://developer.mozilla.org/en-US/blog/rss.xml",
         "checks": [
           {
@@ -1595,7 +1594,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:36.972Z"
+            "checkedAt": "2026-12-28T06:17:12.672Z"
           }
         ]
       },
@@ -1709,10 +1708,10 @@
       "url": "https://hacks.mozilla.org/",
       "feed": "https://hacks.mozilla.org/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:37.232Z",
+      "checkedAt": "2026-12-28T06:17:12.820Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:37.062Z",
+        "checkedAt": "2026-12-28T06:17:12.744Z",
         "finalFeedUrl": "https://hacks.mozilla.org/feed/",
         "checks": [
           {
@@ -1721,7 +1720,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:37.062Z"
+            "checkedAt": "2026-12-28T06:17:12.744Z"
           }
         ]
       },
@@ -1750,11 +1749,12 @@
       "name": "Microsoft Edge Blog",
       "url": "https://blogs.windows.com/msedgedev/",
       "feed": "https://blogs.windows.com/msedgedev/feed/",
-      "status": "ok",
-      "checkedAt": "2026-12-21T05:30:37.460Z",
+      "status": "stale",
+      "checkedAt": "2026-12-28T06:17:13.243Z",
+      "error": "Feed exceeded the five-redirect safety limit",
       "robots": {
-        "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:37.426Z",
+        "status": "blocked",
+        "checkedAt": "2026-12-28T06:17:13.073Z",
         "finalFeedUrl": "https://blogs.windows.com/msedgedev/feed/",
         "checks": [
           {
@@ -1763,28 +1763,51 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:37.426Z"
+            "checkedAt": "2026-12-28T06:17:13.073Z"
+          },
+          {
+            "origin": "https://blogs.windows.com",
+            "robotsUrl": "https://blogs.windows.com/robots.txt",
+            "httpStatus": 200,
+            "decision": "allowed",
+            "reason": "rules-found",
+            "checkedAt": "2026-12-28T06:17:13.073Z"
+          },
+          {
+            "origin": "https://blogs.windows.com",
+            "robotsUrl": "https://blogs.windows.com/robots.txt",
+            "httpStatus": 200,
+            "decision": "allowed",
+            "reason": "rules-found",
+            "checkedAt": "2026-12-28T06:17:13.073Z"
+          },
+          {
+            "origin": "https://blogs.windows.com",
+            "robotsUrl": "https://blogs.windows.com/robots.txt",
+            "httpStatus": 200,
+            "decision": "allowed",
+            "reason": "rules-found",
+            "checkedAt": "2026-12-28T06:17:13.073Z"
+          },
+          {
+            "origin": "https://blogs.windows.com",
+            "robotsUrl": "https://blogs.windows.com/robots.txt",
+            "httpStatus": 200,
+            "decision": "allowed",
+            "reason": "rules-found",
+            "checkedAt": "2026-12-28T06:17:13.073Z"
+          },
+          {
+            "origin": "https://blogs.windows.com",
+            "robotsUrl": "https://blogs.windows.com/robots.txt",
+            "httpStatus": 200,
+            "decision": "allowed",
+            "reason": "rules-found",
+            "checkedAt": "2026-12-28T06:17:13.073Z"
           }
         ]
       },
-      "articles": [
-        {
-          "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
-          "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
-          "publishedAt": "2026-11-17T18:40:43.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
-        },
-        {
-          "title": "Client-side threat detection: how Scareware blocker uncovered malicious notification abuse",
-          "url": "https://blogs.windows.com/msedgedev/2026/11/02/client-side-threat-detection-how-scareware-blocker-uncovered-malicious-notification-abuse/",
-          "publishedAt": "2026-11-02T22:05:53.000Z",
-          "topics": [
-            "frontend-platform"
-          ]
-        }
-      ]
+      "articles": []
     },
     {
       "id": "android-developers",
@@ -1793,10 +1816,10 @@
       "url": "https://android-developers.googleblog.com/",
       "feed": "https://android-developers.googleblog.com/feeds/posts/default",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:38.033Z",
+      "checkedAt": "2026-12-28T06:17:13.679Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:37.887Z",
+        "checkedAt": "2026-12-28T06:17:13.511Z",
         "finalFeedUrl": "https://developer.android.com/static/blog/atom.xml",
         "checks": [
           {
@@ -1805,7 +1828,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-21T05:30:37.587Z"
+            "checkedAt": "2026-12-28T06:17:13.171Z"
           },
           {
             "origin": "https://developer.android.com",
@@ -1813,7 +1836,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:37.887Z"
+            "checkedAt": "2026-12-28T06:17:13.511Z"
           }
         ]
       },
@@ -1845,10 +1868,10 @@
       "url": "https://www.smashingmagazine.com/",
       "feed": "https://www.smashingmagazine.com/feed/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:37.873Z",
+      "checkedAt": "2026-12-28T06:17:13.496Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:37.765Z",
+        "checkedAt": "2026-12-28T06:17:13.360Z",
         "finalFeedUrl": "https://www.smashingmagazine.com/feed/",
         "checks": [
           {
@@ -1857,11 +1880,19 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:37.765Z"
+            "checkedAt": "2026-12-28T06:17:13.360Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Designing AI Recommendations Users Can Own",
+          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "publishedAt": "2026-12-22T13:00:00.000Z",
+          "topics": [
+            "personalization"
+          ]
+        },
         {
           "title": "The Accessibility Debt Of Vibe Coding",
           "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
@@ -1955,14 +1986,6 @@
           "topics": [
             "frontend-platform"
           ]
-        },
-        {
-          "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
-          "url": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-          "publishedAt": "2026-10-31T08:00:00.000Z",
-          "topics": [
-            "bold-color"
-          ]
         }
       ]
     },
@@ -1972,11 +1995,12 @@
       "name": "CSS-Tricks",
       "url": "https://css-tricks.com/",
       "feed": "https://css-tricks.com/feed/",
-      "status": "ok",
-      "checkedAt": "2026-12-21T05:30:38.510Z",
+      "status": "stale",
+      "checkedAt": "2026-12-28T06:17:13.764Z",
+      "error": "HTTP 415",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:37.916Z",
+        "checkedAt": "2026-12-28T06:17:13.666Z",
         "finalFeedUrl": "https://css-tricks.com/feed/",
         "checks": [
           {
@@ -1985,7 +2009,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-21T05:30:37.916Z"
+            "checkedAt": "2026-12-28T06:17:13.666Z"
           }
         ]
       },
@@ -2099,10 +2123,10 @@
       "url": "https://blog.cloudflare.com/",
       "feed": "https://blog.cloudflare.com/rss/",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:38.443Z",
+      "checkedAt": "2026-12-28T06:17:14.033Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:38.393Z",
+        "checkedAt": "2026-12-28T06:17:13.996Z",
         "finalFeedUrl": "https://blog.cloudflare.com/rss/",
         "checks": [
           {
@@ -2111,20 +2135,11 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "Allow: /",
-            "checkedAt": "2026-12-21T05:30:38.393Z"
+            "checkedAt": "2026-12-28T06:17:13.996Z"
           }
         ]
       },
-      "articles": [
-        {
-          "title": "Introducing Search for Agents",
-          "url": "https://blog.cloudflare.com/search-for-agents/",
-          "publishedAt": "2026-11-25T14:00:00.000Z",
-          "topics": [
-            "personalization"
-          ]
-        }
-      ]
+      "articles": []
     },
     {
       "id": "vercel-changelog",
@@ -2133,10 +2148,10 @@
       "url": "https://vercel.com/changelog",
       "feed": "https://vercel.com/changelog/rss",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:38.622Z",
+      "checkedAt": "2026-12-28T06:17:14.226Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:38.462Z",
+        "checkedAt": "2026-12-28T06:17:14.089Z",
         "finalFeedUrl": "https://vercel.com/atom",
         "checks": [
           {
@@ -2145,7 +2160,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:38.462Z"
+            "checkedAt": "2026-12-28T06:17:14.089Z"
           },
           {
             "origin": "https://vercel.com",
@@ -2153,11 +2168,28 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:38.462Z"
+            "checkedAt": "2026-12-28T06:17:14.089Z"
           }
         ]
       },
       "articles": [
+        {
+          "title": "Building vgpu, a WebGPU library designed by and for agents",
+          "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+          "publishedAt": "2026-12-24T07:00:00.000Z",
+          "topics": [
+            "frontend-platform",
+            "accessibility-performance"
+          ]
+        },
+        {
+          "title": "Vercel Drives are now accessible without a Sandbox",
+          "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+          "publishedAt": "2026-12-23T20:52:00.000Z",
+          "topics": [
+            "sustainable-design"
+          ]
+        },
         {
           "title": "Search logs across Vercel projects",
           "url": "https://vercel.com/changelog/search-your-team-s-logs-across-every-project-in-one-place",
@@ -2184,10 +2216,10 @@
       "url": "https://medium.com/pinterest-engineering",
       "feed": "https://medium.com/feed/pinterest-engineering",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:40.054Z",
+      "checkedAt": "2026-12-28T06:17:16.563Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:34.394Z",
+        "checkedAt": "2026-12-28T06:17:10.316Z",
         "finalFeedUrl": "https://medium.com/feed/pinterest-engineering",
         "checks": [
           {
@@ -2196,7 +2228,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:34.394Z"
+            "checkedAt": "2026-12-28T06:17:10.316Z"
           }
         ]
       },
@@ -2219,10 +2251,10 @@
       "url": "https://www.w3.org/WAI/",
       "feed": "https://www.w3.org/WAI/feed.xml",
       "status": "ok",
-      "checkedAt": "2026-12-21T05:30:38.907Z",
+      "checkedAt": "2026-12-28T06:17:14.170Z",
       "robots": {
         "status": "allowed",
-        "checkedAt": "2026-12-21T05:30:38.883Z",
+        "checkedAt": "2026-12-28T06:17:14.154Z",
         "finalFeedUrl": "https://www.w3.org/WAI/feed.xml",
         "checks": [
           {
@@ -2231,7 +2263,7 @@
             "httpStatus": 200,
             "decision": "allowed",
             "reason": "rules-found",
-            "checkedAt": "2026-12-21T05:30:38.883Z"
+            "checkedAt": "2026-12-28T06:17:14.154Z"
           }
         ]
       },
@@ -2332,6 +2364,40 @@
   ],
   "articles": [
     {
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "topics": [
+        "frontend-platform",
+        "accessibility-performance"
+      ],
+      "sourceId": "vercel-changelog",
+      "source": "Vercel Changelog",
+      "company": "Vercel"
+    },
+    {
+      "title": "Vercel Drives are now accessible without a Sandbox",
+      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "publishedAt": "2026-12-23T20:52:00.000Z",
+      "topics": [
+        "sustainable-design"
+      ],
+      "sourceId": "vercel-changelog",
+      "source": "Vercel Changelog",
+      "company": "Vercel"
+    },
+    {
+      "title": "Designing AI Recommendations Users Can Own",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "topics": [
+        "personalization"
+      ],
+      "sourceId": "smashing-magazine",
+      "source": "Smashing Magazine",
+      "company": "Smashing Media"
+    },
+    {
       "title": "Generative Recommendation at Netflix with Semantic IDs",
       "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
       "publishedAt": "2026-12-19T11:16:31.000Z",
@@ -2365,6 +2431,17 @@
       "sourceId": "webkit-blog",
       "source": "WebKit Blog",
       "company": "Apple WebKit"
+    },
+    {
+      "title": "Polyfill view transitions with view-transitions-mock",
+      "url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "topics": [
+        "frontend-platform"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
     },
     {
       "title": "The Accessibility Debt Of Vibe Coding",
@@ -2438,22 +2515,22 @@
       "company": "Smashing Media"
     },
     {
-      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-      "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+      "title": "What's new in WebGPU (Chrome 157-160)",
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "topics": [
-        "accessibility-performance"
+        "webview-hybrid"
       ],
       "sourceId": "chrome-developers",
       "source": "Chrome for Developers",
       "company": "Google Chrome"
     },
     {
-      "title": "What's new in WebGPU (Chrome 157-160)",
-      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+      "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "topics": [
-        "webview-hybrid"
+        "accessibility-performance"
       ],
       "sourceId": "chrome-developers",
       "source": "Chrome for Developers",
@@ -2606,6 +2683,19 @@
       "company": "Smashing Media"
     },
     {
+      "title": "Steer your coding agent from Chrome DevTools with agent context comments",
+      "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "topics": [
+        "microinteractions",
+        "frontend-platform",
+        "accessibility-performance"
+      ],
+      "sourceId": "chrome-developers",
+      "source": "Chrome for Developers",
+      "company": "Google Chrome"
+    },
+    {
       "title": "CSS Wrapped 2026",
       "url": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
       "publishedAt": "2026-12-08T08:00:00.000Z",
@@ -2614,19 +2704,6 @@
         "3d-graphics-animation",
         "sustainable-design",
         "microinteractions"
-      ],
-      "sourceId": "chrome-developers",
-      "source": "Chrome for Developers",
-      "company": "Google Chrome"
-    },
-    {
-      "title": "Steer your coding agent from Chrome DevTools with agent context comments",
-      "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "topics": [
-        "microinteractions",
-        "frontend-platform",
-        "accessibility-performance"
       ],
       "sourceId": "chrome-developers",
       "source": "Chrome for Developers",
@@ -2759,17 +2836,6 @@
       "company": "IBM"
     },
     {
-      "title": "Introducing Search for Agents",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "topics": [
-        "personalization"
-      ],
-      "sourceId": "cloudflare-blog",
-      "source": "Cloudflare Blog",
-      "company": "Cloudflare"
-    },
-    {
       "title": "The art of playing a supporting role",
       "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
       "publishedAt": "2026-11-24T14:00:00.000Z",
@@ -2791,17 +2857,6 @@
       "sourceId": "webkit-blog",
       "source": "WebKit Blog",
       "company": "Apple WebKit"
-    },
-    {
-      "title": "Edge for Business becomes the most used enterprise browser and unveils Ignite 2026 innovations",
-      "url": "https://blogs.windows.com/msedgedev/2026/11/17/edge-for-business-ignite-2026-innovations/",
-      "publishedAt": "2026-11-17T18:40:43.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "microsoft-edge",
-      "source": "Microsoft Edge Blog",
-      "company": "Microsoft Edge"
     },
     {
       "title": "Meet AI 2027 Conference (Dec 1)",
@@ -2899,17 +2954,6 @@
       "company": "Smashing Media"
     },
     {
-      "title": "Client-side threat detection: how Scareware blocker uncovered malicious notification abuse",
-      "url": "https://blogs.windows.com/msedgedev/2026/11/02/client-side-threat-detection-how-scareware-blocker-uncovered-malicious-notification-abuse/",
-      "publishedAt": "2026-11-02T22:05:53.000Z",
-      "topics": [
-        "frontend-platform"
-      ],
-      "sourceId": "microsoft-edge",
-      "source": "Microsoft Edge Blog",
-      "company": "Microsoft Edge"
-    },
-    {
       "title": "New to the web platform in October",
       "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
       "publishedAt": "2026-11-02T08:00:00.000Z",
@@ -2919,17 +2963,6 @@
       "sourceId": "web-dev",
       "source": "web.dev",
       "company": "Google Chrome"
-    },
-    {
-      "title": "A Spark Of Color In November’s Gray (2026 Wallpapers Edition)",
-      "url": "https://smashingmagazine.com/2026/10/desktop-wallpaper-calendars-november-2026/",
-      "publishedAt": "2026-10-31T08:00:00.000Z",
-      "topics": [
-        "bold-color"
-      ],
-      "sourceId": "smashing-magazine",
-      "source": "Smashing Magazine",
-      "company": "Smashing Media"
     },
     {
       "title": "Real enough? Synthetic users, synthetic data, and the limits of simulation",
@@ -2966,18 +2999,6 @@
       "sourceId": "microsoft-design",
       "source": "Microsoft Design",
       "company": "Microsoft"
-    },
-    {
-      "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
-      "url": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49",
-      "publishedAt": "2026-10-26T16:01:02.000Z",
-      "topics": [
-        "personalization",
-        "realtime-content"
-      ],
-      "sourceId": "netflix-techblog",
-      "source": "Netflix TechBlog",
-      "company": "Netflix"
     },
     {
       "title": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
